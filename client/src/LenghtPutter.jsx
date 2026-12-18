@@ -12,7 +12,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 1/4\"",
         "PXG Slant Pistol": "40 1/4\"",
         "PXG Slant Pistol Mid": "40 1/4\"",
-        "PXG XL": "40 1/4\"",
+        "PXG Straight XL": "40 1/4\"",
         "Super Stroke Flatso 1.0": "40 1/4\"",
         "Super Stroke Flatso 2.0": "40 1/4\"",
         "Super Stroke Flatso 3.0": "40 1/4\"",
@@ -21,7 +21,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 1/4\"",
         "Super Stroke Pistol 3.0": "40 1/4\"",
         "Super Stroke Plus 2.0 XL": "40 1/4\"",
-        "SinkFit": "40 1/4\"",
+        "PXG Sink Fit Skinny": "40 1/4\"",
         "Winn Excell 15\"": "40 1/4\""
       },
       "M16 Straight Chrome" : {
@@ -34,7 +34,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 1/4\"",
         "PXG Slant Pistol": "40 1/4\"",
         "PXG Slant Pistol Mid": "40 1/4\"",
-        "PXG XL": "40 1/4\"",
+        "PXG Straight XL": "40 1/4\"",
         "Super Stroke Flatso 1.0": "40 1/4\"",
         "Super Stroke Flatso 2.0": "40 1/4\"",
         "Super Stroke Flatso 3.0": "40 1/4\"",
@@ -43,7 +43,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 1/4\"",
         "Super Stroke Pistol 3.0": "40 1/4\"",
         "Super Stroke Plus 2.0 XL": "40 1/4\"",
-        "SinkFit": "40 1/4\"",
+        "PXG Sink Fit Skinny": "40 1/4\"",
         "Winn Excell 15\"": "40 1/4\""
       },
       "Straight Steel Chrome" : {
@@ -56,7 +56,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 3/4\"",
         "PXG Slant Pistol": "40 3/4\"",
         "PXG Slant Pistol Mid": "40 3/4\"",
-        "PXG XL": "40 3/4\"",
+        "PXG Straight XL": "40 3/4\"",
         "Super Stroke Flatso 1.0": "40 3/4\"",
         "Super Stroke Flatso 2.0": "40 3/4\"",
         "Super Stroke Flatso 3.0": "40 3/4\"",
@@ -65,7 +65,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 3/4\"",
         "Super Stroke Pistol 3.0": "40 3/4\"",
         "Super Stroke Plus 2.0 XL": "40 3/4\"",
-        "SinkFit": "40 3/4\"",
+        "PXG Sink Fit Skinny": "40 3/4\"",
         "Winn Excell 15\"": "40 3/4\""
       }
   };
@@ -81,7 +81,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29 1/4\"",
         "PXG Slant Pistol": "29 1/4\"",
         "PXG Slant Pistol Mid": "29 1/4\"",
-        "PXG XL": "35 3/4\"",
+        "PXG Straight XL": "35 3/4\"",
         "Super Stroke Flatso 1.0": "29 1/4\"",
         "Super Stroke Flatso 2.0": "29 1/4\"",
         "Super Stroke Flatso 3.0": "29 1/4\"",
@@ -90,7 +90,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29 1/4\"",
         "Super Stroke Pistol 3.0": "29 1/4\"",
         "Super Stroke Plus 2.0 XL": "31 3/4\"",
-        "SinkFit": "26 1/2\"",
+        "PXG Sink Fit Skinny": "26 1/2\"",
         "Winn Excell 15\"": "29 1/4\""
       },
       "M16 Straight Chrome" : {
@@ -103,7 +103,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29 1/2\"",
         "PXG Slant Pistol": "29 1/2\"",
         "PXG Slant Pistol Mid": "29 1/2\"",
-        "PXG XL": "36\"",
+        "PXG Straight XL": "36\"",
         "Super Stroke Flatso 1.0": "29 1/2\"",
         "Super Stroke Flatso 2.0": "29 1/2\"",
         "Super Stroke Flatso 3.0": "29 1/2\"",
@@ -112,7 +112,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29 1/2\"",
         "Super Stroke Pistol 3.0": "29 1/2\"",
         "Super Stroke Plus 2.0 XL": "32\"",
-        "SinkFit": "27\"",
+        "PXG Sink Fit Skinny": "27\"",
         "Winn Excell 15\"": "29 1/2\""
       },
       "Straight Steel Chrome" : {
@@ -125,7 +125,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "31 3/4\"",
         "PXG Slant Pistol": "31 3/4\"",
         "PXG Slant Pistol Mid": "31 3/4\"",
-        "PXG XL": "38\"",
+        "PXG Straight XL": "38\"",
         "Super Stroke Flatso 1.0": "31 3/4\"",
         "Super Stroke Flatso 2.0": "31 3/4\"",
         "Super Stroke Flatso 3.0": "31 3/4\"",
@@ -134,7 +134,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "31 3/4\"",
         "Super Stroke Pistol 3.0": "31 3/4\"",
         "Super Stroke Plus 2.0 XL": "33 3/4\"",
-        "SinkFit": "27\"",
+        "PXG Sink Fit Skinny": "27\"",
         "Winn Excell 15\"": "31 3/4\""
       }
   };
@@ -150,7 +150,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40\"",
         "PXG Slant Pistol": "40\"",
         "PXG Slant Pistol Mid": "40\"",
-        "PXG XL": "40\"",
+        "PXG Straight XL": "40\"",
         "Super Stroke Flatso 1.0": "40\"",
         "Super Stroke Flatso 2.0": "40\"",
         "Super Stroke Flatso 3.0": "40\"",
@@ -159,7 +159,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40\"",
         "Super Stroke Pistol 3.0": "40\"",
         "Super Stroke Plus 2.0 XL": "40\"",
-        "SinkFit": "40\"",
+        "PXG Sink Fit Skinny": "40\"",
         "Winn Excell 15\"": "40\""
       },
       "M16 Straight Chrome" : {
@@ -172,7 +172,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40\"",
         "PXG Slant Pistol": "40\"",
         "PXG Slant Pistol Mid": "40\"",
-        "PXG XL": "40\"",
+        "PXG Straight XL": "40\"",
         "Super Stroke Flatso 1.0": "40\"",
         "Super Stroke Flatso 2.0": "40\"",
         "Super Stroke Flatso 3.0": "40\"",
@@ -181,7 +181,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40\"",
         "Super Stroke Pistol 3.0": "40\"",
         "Super Stroke Plus 2.0 XL": "40\"",
-        "SinkFit": "40\"",
+        "PXG Sink Fit Skinny": "40\"",
         "Winn Excell 15\"": "40\""
       },
       "Straight Steel Chrome" : {
@@ -194,7 +194,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 1/2\"",
         "PXG Slant Pistol": "40 1/2\"",
         "PXG Slant Pistol Mid": "40 1/2\"",
-        "PXG XL": "40 1/2\"",
+        "PXG Straight XL": "40 1/2\"",
         "Super Stroke Flatso 1.0": "40 1/2\"",
         "Super Stroke Flatso 2.0": "40 1/2\"",
         "Super Stroke Flatso 3.0": "40 1/2\"",
@@ -203,7 +203,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 1/2\"",
         "Super Stroke Pistol 3.0": "40 1/2\"",
         "Super Stroke Plus 2.0 XL": "40 1/2\"",
-        "SinkFit": "40 1/2\"",
+        "PXG Sink Fit Skinny": "40 1/2\"",
         "Winn Excell 15\"": "40 1/2\""
       }
   };
@@ -219,7 +219,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29\"",
         "PXG Slant Pistol": "29\"",
         "PXG Slant Pistol Mid": "29\"",
-        "PXG XL": "35 1/2\"",
+        "PXG Straight XL": "35 1/2\"",
         "Super Stroke Flatso 1.0": "29\"",
         "Super Stroke Flatso 2.0": "29\"",
         "Super Stroke Flatso 3.0": "29\"",
@@ -228,7 +228,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29\"",
         "Super Stroke Pistol 3.0": "29\"",
         "Super Stroke Plus 2.0 XL": "31 1/2\"",
-        "SinkFit": "26 1/2\"",
+        "PXG Sink Fit Skinny": "26 1/2\"",
         "Winn Excell 15\"": "29\""
       },
       "M16 Straight Chrome" : {
@@ -241,7 +241,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29 1/4\"",
         "PXG Slant Pistol": "29 1/4\"",
         "PXG Slant Pistol Mid": "29 1/4\"",
-        "PXG XL": "35 3/4\"",
+        "PXG Straight XL": "35 3/4\"",
         "Super Stroke Flatso 1.0": "29 1/4\"",
         "Super Stroke Flatso 2.0": "29 1/4\"",
         "Super Stroke Flatso 3.0": "29 1/4\"",
@@ -250,7 +250,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29 1/4\"",
         "Super Stroke Pistol 3.0": "29 1/4\"",
         "Super Stroke Plus 2.0 XL": "31 3/4\"",
-        "SinkFit": "26 1/2\"",
+        "PXG Sink Fit Skinny": "26 1/2\"",
         "Winn Excell 15\"": "29 1/4\""
       },
       "Straight Steel Chrome" : {
@@ -263,7 +263,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "31 1/4\"",
         "PXG Slant Pistol": "31 1/4\"",
         "PXG Slant Pistol Mid": "31 1/4\"",
-        "PXG XL": "37 3/4\"",
+        "PXG Straight XL": "37 3/4\"",
         "Super Stroke Flatso 1.0": "31 1/4\"",
         "Super Stroke Flatso 2.0": "31 1/4\"",
         "Super Stroke Flatso 3.0": "31 1/4\"",
@@ -272,7 +272,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "31 1/4\"",
         "Super Stroke Pistol 3.0": "31 1/4\"",
         "Super Stroke Plus 2.0 XL": "33 1/4\"",
-        "SinkFit": "26 3/4\"",
+        "PXG Sink Fit Skinny": "26 3/4\"",
         "Winn Excell 15\"": "31 1/4\""
       }
   };
@@ -288,7 +288,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '39 3/4"',
         "PXG Slant Pistol":'39 3/4"',
         "PXG Slant Pistol Mid": '39 3/4"',
-        "PXG XL": '39 3/4"',
+        "PXG Straight XL": '39 3/4"',
         "Super Stroke Flatso 1.0": '39 3/4"',
         "Super Stroke Flatso 2.0": '39 3/4"',
         "Super Stroke Flatso 3.0": '39 3/4"',
@@ -297,7 +297,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '39 3/4"',
         "Super Stroke Pistol 3.0": '39 3/4"',
         "Super Stroke Plus 2.0 XL": '39 3/4"',
-        "SinkFit": '39 3/4"',
+        "PXG Sink Fit Skinny": '39 3/4"',
         "Winn Excell 15\"": '39 3/4"'
       },
       "M16 Double Bend Chrome" : {
@@ -310,7 +310,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '39 3/4"',
         "PXG Slant Pistol":'39 3/4"',
         "PXG Slant Pistol Mid": '39 3/4"',
-        "PXG XL": '39 3/4"',
+        "PXG Straight XL": '39 3/4"',
         "Super Stroke Flatso 1.0": '39 3/4"',
         "Super Stroke Flatso 2.0": '39 3/4"',
         "Super Stroke Flatso 3.0": '39 3/4"',
@@ -319,7 +319,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '39 3/4"',
         "Super Stroke Pistol 3.0": '39 3/4"',
         "Super Stroke Plus 2.0 XL": '39 3/4"',
-        "SinkFit": '39 3/4"',
+        "PXG Sink Fit Skinny": '39 3/4"',
         "Winn Excell 15\"": '39 3/4"'
       },
       "Double Bend Steel Chrome" : {
@@ -332,7 +332,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '39 1/2"',
         "PXG Slant Pistol":'39 1/2"',
         "PXG Slant Pistol Mid": '39 1/2"',
-        "PXG XL": '39 1/2"',
+        "PXG Straight XL": '39 1/2"',
         "Super Stroke Flatso 1.0": '39 1/2"',
         "Super Stroke Flatso 2.0": '39 1/2"',
         "Super Stroke Flatso 3.0": '39 1/2"',
@@ -341,7 +341,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '39 1/2"',
         "Super Stroke Pistol 3.0": '39 1/2"',
         "Super Stroke Plus 2.0 XL": '39 1/2"',
-        "SinkFit": '39 1/2"',
+        "PXG Sink Fit Skinny": '39 1/2"',
         "Winn Excell 15\"": '39 1/2"'
       }
   };
@@ -357,7 +357,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '28 3/4"',
         "PXG Slant Pistol":'28 3/4"',
         "PXG Slant Pistol Mid": '28 3/4"',
-        "PXG XL": '35"',
+        "PXG Straight XL": '35"',
         "Super Stroke Flatso 1.0": '28 3/4"',
         "Super Stroke Flatso 2.0": '28 3/4"',
         "Super Stroke Flatso 3.0": '28 3/4"',
@@ -366,7 +366,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '28 3/4"',
         "Super Stroke Pistol 3.0": '28 3/4"',
         "Super Stroke Plus 2.0 XL": '31 3/4"',
-        "SinkFit": '26"',
+        "PXG Sink Fit Skinny": '26"',
         "Winn Excell 15\"": '28 3/4"'
       },
       "M16 Double Bend Chrome" : {
@@ -379,7 +379,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '31 1/4"',
         "PXG Slant Pistol":'31 1/4"',
         "PXG Slant Pistol Mid": '31 1/4"',
-        "PXG XL": 'Not Possible',
+        "PXG Straight XL": 'Not Possible',
         "Super Stroke Flatso 1.0": '31 1/4"',
         "Super Stroke Flatso 2.0": '31 1/4"',
         "Super Stroke Flatso 3.0": '31 1/4"',
@@ -388,7 +388,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '31 1/4"',
         "Super Stroke Pistol 3.0": '31 1/4"',
         "Super Stroke Plus 2.0 XL": '32 3/4"',
-        "SinkFit": '26 1/2"',
+        "PXG Sink Fit Skinny": '26 1/2"',
         "Winn Excell 15\"": '31 1/4"'
       },
       "Double Bend Steel Chrome" : {
@@ -401,7 +401,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '31 1/4"',
         "PXG Slant Pistol":'31 1/4"',
         "PXG Slant Pistol Mid": '31 1/4"',
-        "PXG XL": 'Not Possible',
+        "PXG Straight XL": 'Not Possible',
         "Super Stroke Flatso 1.0": '31 1/4"',
         "Super Stroke Flatso 2.0": '31 1/4"',
         "Super Stroke Flatso 3.0": '31 1/4"',
@@ -410,7 +410,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '31 1/4"',
         "Super Stroke Pistol 3.0": '31 1/4"',
         "Super Stroke Plus 2.0 XL": '33 1/2"',
-        "SinkFit": '27 1/4"',
+        "PXG Sink Fit Skinny": '27 1/4"',
         "Winn Excell 15\"": '31 1/4"'
       }
   };
@@ -426,7 +426,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '40 1/4"',
         "PXG Slant Pistol": '40 1/4"',
         "PXG Slant Pistol Mid": '40 1/4"',
-        "PXG XL": '40 1/4"',
+        "PXG Straight XL": '40 1/4"',
         "Super Stroke Flatso 1.0": '40 1/4"',
         "Super Stroke Flatso 2.0": '40 1/4"',
         "Super Stroke Flatso 3.0": '40 1/4"',
@@ -435,7 +435,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '40 1/4"',
         "Super Stroke Pistol 3.0": '40 1/4"',
         "Super Stroke Plus 2.0 XL": '40 1/4"',
-        "SinkFit": '40 1/4"',
+        "PXG Sink Fit Skinny": '40 1/4"',
         "Winn Excell 15\"": '40 1/4"'
       },
       "M16 Straight Chrome" : {
@@ -448,7 +448,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '40 1/4"',
         "PXG Slant Pistol": '40 1/4"',
         "PXG Slant Pistol Mid": '40 1/4"',
-        "PXG XL": '40 1/4"',
+        "PXG Straight XL": '40 1/4"',
         "Super Stroke Flatso 1.0": '40 1/4"',
         "Super Stroke Flatso 2.0": '40 1/4"',
         "Super Stroke Flatso 3.0": '40 1/4"',
@@ -457,7 +457,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '40 1/4"',
         "Super Stroke Pistol 3.0": '40 1/4"',
         "Super Stroke Plus 2.0 XL": '40 1/4"',
-        "SinkFit": '40 1/4"',
+        "PXG Sink Fit Skinny": '40 1/4"',
         "Winn Excell 15\"": '40 1/4"'
       },
       "Straight Steel Chrome" : {
@@ -470,7 +470,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '40 3/4"',
         "PXG Slant Pistol": '40 3/4"',
         "PXG Slant Pistol Mid": '40 3/4"',
-        "PXG XL": '40 3/4"',
+        "PXG Straight XL": '40 3/4"',
         "Super Stroke Flatso 1.0": '40 3/4"',
         "Super Stroke Flatso 2.0": '40 3/4"',
         "Super Stroke Flatso 3.0": '40 3/4"',
@@ -479,7 +479,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '40 3/4"',
         "Super Stroke Pistol 3.0": '40 3/4"',
         "Super Stroke Plus 2.0 XL": '40 3/4"',
-        "SinkFit": '40 3/4"',
+        "PXG Sink Fit Skinny": '40 3/4"',
         "Winn Excell 15\"": '40 3/4"'
       }
   };
@@ -495,7 +495,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '29"',
         "PXG Slant Pistol": '29"',
         "PXG Slant Pistol Mid": '29"',
-        "PXG XL": '35 1/4"',
+        "PXG Straight XL": '31 1/4"',
         "Super Stroke Flatso 1.0": '29"',
         "Super Stroke Flatso 2.0": '29"',
         "Super Stroke Flatso 3.0": '29"',
@@ -504,7 +504,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '29"',
         "Super Stroke Pistol 3.0": '29"',
         "Super Stroke Plus 2.0 XL": '32 1/2"',
-        "SinkFit": '27"',
+        "PXG Sink Fit Skinny": '27"',
         "Winn Excell 15\"": '29"'
       },
       "M16 Straight Chrome" : {
@@ -517,7 +517,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '29 1/4"',
         "PXG Slant Pistol": '29 1/4"',
         "PXG Slant Pistol Mid": '29 1/4"',
-        "PXG XL": '36"',
+        "PXG Straight XL": '36"',
         "Super Stroke Flatso 1.0": '29 1/4"',
         "Super Stroke Flatso 2.0": '29 1/4"',
         "Super Stroke Flatso 3.0": '29 1/4"',
@@ -526,7 +526,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '29 1/4"',
         "Super Stroke Pistol 3.0": '29 1/4"',
         "Super Stroke Plus 2.0 XL": '32 1/2"',
-        "SinkFit": '28"',
+        "PXG Sink Fit Skinny": '28"',
         "Winn Excell 15\"": '29 1/4"'
       },
       "Straight Steel Chrome" : {
@@ -539,7 +539,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '31"',
         "PXG Slant Pistol": '31"',
         "PXG Slant Pistol Mid": '31"',
-        "PXG XL": '36"',
+        "PXG Straight XL": '36"',
         "Super Stroke Flatso 1.0": '31"',
         "Super Stroke Flatso 2.0": '31"',
         "Super Stroke Flatso 3.0": '31"',
@@ -548,7 +548,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '31"',
         "Super Stroke Pistol 3.0": '31"',
         "Super Stroke Plus 2.0 XL": '32 1/2"',
-        "SinkFit": '28"',
+        "PXG Sink Fit Skinny": '28"',
         "Winn Excell 15\"": '31"'
       }
   };
@@ -564,7 +564,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 1/4\"",
         "PXG Slant Pistol": "40 1/4\"",
         "PXG Slant Pistol Mid": "40 1/4\"",
-        "PXG XL": "40 1/4\"",
+        "PXG Straight XL": "40 1/4\"",
         "Super Stroke Flatso 1.0": "40 1/4\"",
         "Super Stroke Flatso 2.0": "40 1/4\"",
         "Super Stroke Flatso 3.0": "40 1/4\"",
@@ -573,7 +573,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 1/4\"",
         "Super Stroke Pistol 3.0": "40 1/4\"",
         "Super Stroke Plus 2.0 XL": "40 1/4\"",
-        "SinkFit": "40 1/4\"",
+        "PXG Sink Fit Skinny": "40 1/4\"",
         "Winn Excell 15\"": "40 1/4\""
       },
       "M16 Straight Chrome" : {
@@ -586,7 +586,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 1/4\"",
         "PXG Slant Pistol": "40 1/4\"",
         "PXG Slant Pistol Mid": "40 1/4\"",
-        "PXG XL": "40 1/4\"",
+        "PXG Straight XL": "40 1/4\"",
         "Super Stroke Flatso 1.0": "40 1/4\"",
         "Super Stroke Flatso 2.0": "40 1/4\"",
         "Super Stroke Flatso 3.0": "40 1/4\"",
@@ -595,7 +595,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 1/4\"",
         "Super Stroke Pistol 3.0": "40 1/4\"",
         "Super Stroke Plus 2.0 XL": "40 1/4\"",
-        "SinkFit": "40 1/4\"",
+        "PXG Sink Fit Skinny": "40 1/4\"",
         "Winn Excell 15\"": "40 1/4\""
       },
       "Straight Steel Chrome" : {
@@ -608,7 +608,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 3/4\"",
         "PXG Slant Pistol": "40 3/4\"",
         "PXG Slant Pistol Mid": "40 3/4\"",
-        "PXG XL": "40 3/4\"",
+        "PXG Straight XL": "40 3/4\"",
         "Super Stroke Flatso 1.0": "40 3/4\"",
         "Super Stroke Flatso 2.0": "40 3/4\"",
         "Super Stroke Flatso 3.0": "40 3/4\"",
@@ -617,7 +617,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 3/4\"",
         "Super Stroke Pistol 3.0": "40 3/4\"",
         "Super Stroke Plus 2.0 XL": "40 3/4\"",
-        "SinkFit": "40 3/4\"",
+        "PXG Sink Fit Skinny": "40 3/4\"",
         "Winn Excell 15\"": "40 3/4\""
       }
   };
@@ -633,7 +633,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29\"",
         "PXG Slant Pistol": "29\"",
         "PXG Slant Pistol Mid": "29\"",
-        "PXG XL": "35 1/4\"",
+        "PXG Straight XL": "31 1/4\"",
         "Super Stroke Flatso 1.0": "29\"",
         "Super Stroke Flatso 2.0": "29\"",
         "Super Stroke Flatso 3.0": "29\"",
@@ -642,7 +642,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29\"",
         "Super Stroke Pistol 3.0": "29\"",
         "Super Stroke Plus 2.0 XL": "32 1/2\"",
-        "SinkFit": "27\"",
+        "PXG Sink Fit Skinny": "27\"",
         "Winn Excell 15\"": "29\""
       },
       "M16 Straight Chrome" : {
@@ -655,7 +655,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29 1/4\"",
         "PXG Slant Pistol": "29 1/4\"",
         "PXG Slant Pistol Mid": "29 1/4\"",
-        "PXG XL": "36\"",
+        "PXG Straight XL": "36\"",
         "Super Stroke Flatso 1.0": "29 1/4\"",
         "Super Stroke Flatso 2.0": "29 1/4\"",
         "Super Stroke Flatso 3.0": "29 1/4\"",
@@ -664,7 +664,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29 1/4\"",
         "Super Stroke Pistol 3.0": "29 1/4\"",
         "Super Stroke Plus 2.0 XL": "32 1/2\"",
-        "SinkFit": "28\"",
+        "PXG Sink Fit Skinny": "28\"",
         "Winn Excell 15\"": "29 1/4\""
       },
       "Straight Steel Chrome" : {
@@ -677,7 +677,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "31\"",
         "PXG Slant Pistol": "31\"",
         "PXG Slant Pistol Mid": "31\"",
-        "PXG XL": "36\"",
+        "PXG Straight XL": "36\"",
         "Super Stroke Flatso 1.0": "31\"",
         "Super Stroke Flatso 2.0": "31\"",
         "Super Stroke Flatso 3.0": "31\"",
@@ -686,7 +686,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "31\"",
         "Super Stroke Pistol 3.0": "31\"",
         "Super Stroke Plus 2.0 XL": "32 1/2\"",
-        "SinkFit": "28\"",
+        "PXG Sink Fit Skinny": "28\"",
         "Winn Excell 15\"": "31\""
       }
   };
@@ -702,7 +702,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 1/4\"",
         "PXG Slant Pistol": "40 1/4\"",
         "PXG Slant Pistol Mid": "40 1/4\"",
-        "PXG XL": "40 1/4\"",
+        "PXG Straight XL": "40 1/4\"",
         "Super Stroke Flatso 1.0": "40 1/4\"",
         "Super Stroke Flatso 2.0": "40 1/4\"",
         "Super Stroke Flatso 3.0": "40 1/4\"",
@@ -711,7 +711,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 1/4\"",
         "Super Stroke Pistol 3.0": "40 1/4\"",
         "Super Stroke Plus 2.0 XL": "40 1/4\"",
-        "SinkFit": "40 1/4\"",
+        "PXG Sink Fit Skinny": "40 1/4\"",
         "Winn Excell 15\"": "40 1/4\""
       },
       "M16 Straight Chrome" : {
@@ -724,7 +724,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 1/4\"",
         "PXG Slant Pistol": "40 1/4\"",
         "PXG Slant Pistol Mid": "40 1/4\"",
-        "PXG XL": "40 1/4\"",
+        "PXG Straight XL": "40 1/4\"",
         "Super Stroke Flatso 1.0": "40 1/4\"",
         "Super Stroke Flatso 2.0": "40 1/4\"",
         "Super Stroke Flatso 3.0": "40 1/4\"",
@@ -733,7 +733,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 1/4\"",
         "Super Stroke Pistol 3.0": "40 1/4\"",
         "Super Stroke Plus 2.0 XL": "40 1/4\"",
-        "SinkFit": "40 1/4\"",
+        "PXG Sink Fit Skinny": "40 1/4\"",
         "Winn Excell 15\"": "40 1/4\""
       },
       "Straight Steel Chrome" : {
@@ -746,7 +746,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 3/4\"",
         "PXG Slant Pistol": "40 3/4\"",
         "PXG Slant Pistol Mid": "40 3/4\"",
-        "PXG XL": "40 3/4\"",
+        "PXG Straight XL": "40 3/4\"",
         "Super Stroke Flatso 1.0": "40 3/4\"",
         "Super Stroke Flatso 2.0": "40 3/4\"",
         "Super Stroke Flatso 3.0": "40 3/4\"",
@@ -755,7 +755,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 3/4\"",
         "Super Stroke Pistol 3.0": "40 3/4\"",
         "Super Stroke Plus 2.0 XL": "40 3/4\"",
-        "SinkFit": "40 3/4\"",
+        "PXG Sink Fit Skinny": "40 3/4\"",
         "Winn Excell 15\"": "40 3/4\""
       }
   };
@@ -771,7 +771,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29\"",
         "PXG Slant Pistol": "29\"",
         "PXG Slant Pistol Mid": "29\"",
-        "PXG XL": "35 1/4\"",
+        "PXG Straight XL": "31 1/4\"",
         "Super Stroke Flatso 1.0": "29\"",
         "Super Stroke Flatso 2.0": "29\"",
         "Super Stroke Flatso 3.0": "29\"",
@@ -780,7 +780,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29\"",
         "Super Stroke Pistol 3.0": "29\"",
         "Super Stroke Plus 2.0 XL": "32 1/2\"",
-        "SinkFit": "27\"",
+        "PXG Sink Fit Skinny": "27\"",
         "Winn Excell 15\"": "29\""
       },
       "M16 Straight Chrome" : {
@@ -793,7 +793,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29 1/4\"",
         "PXG Slant Pistol": "29 1/4\"",
         "PXG Slant Pistol Mid": "29 1/4\"",
-        "PXG XL": "36\"",
+        "PXG Straight XL": "36\"",
         "Super Stroke Flatso 1.0": "29 1/4\"",
         "Super Stroke Flatso 2.0": "29 1/4\"",
         "Super Stroke Flatso 3.0": "29 1/4\"",
@@ -802,7 +802,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29 1/4\"",
         "Super Stroke Pistol 3.0": "29 1/4\"",
         "Super Stroke Plus 2.0 XL": "32 1/2\"",
-        "SinkFit": "28\"",
+        "PXG Sink Fit Skinny": "28\"",
         "Winn Excell 15\"": "29 1/4\""
       },
       "Straight Steel Chrome" : {
@@ -815,7 +815,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "31\"",
         "PXG Slant Pistol": "31\"",
         "PXG Slant Pistol Mid": "31\"",
-        "PXG XL": "36\"",
+        "PXG Straight XL": "36\"",
         "Super Stroke Flatso 1.0": "31\"",
         "Super Stroke Flatso 2.0": "31\"",
         "Super Stroke Flatso 3.0": "31\"",
@@ -824,7 +824,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "31\"",
         "Super Stroke Pistol 3.0": "31\"",
         "Super Stroke Plus 2.0 XL": "32 1/2\"",
-        "SinkFit": "28\"",
+        "PXG Sink Fit Skinny": "28\"",
         "Winn Excell 15\"": "31\""
       }
   };
@@ -840,7 +840,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 1/4\"",
         "PXG Slant Pistol": "40 1/4\"",
         "PXG Slant Pistol Mid": "40 1/4\"",
-        "PXG XL": "40 1/4\"",
+        "PXG Straight XL": "40 1/4\"",
         "Super Stroke Flatso 1.0": "40 1/4\"",
         "Super Stroke Flatso 2.0": "40 1/4\"",
         "Super Stroke Flatso 3.0": "40 1/4\"",
@@ -849,7 +849,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 1/4\"",
         "Super Stroke Pistol 3.0": "40 1/4\"",
         "Super Stroke Plus 2.0 XL": "40 1/4\"",
-        "SinkFit": "40 1/4\"",
+        "PXG Sink Fit Skinny": "40 1/4\"",
         "Winn Excell 15\"": "40 1/4\""
       },
       "M16 Straight Chrome" : {
@@ -862,7 +862,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 1/4\"",
         "PXG Slant Pistol": "40 1/4\"",
         "PXG Slant Pistol Mid": "40 1/4\"",
-        "PXG XL": "40 1/4\"",
+        "PXG Straight XL": "40 1/4\"",
         "Super Stroke Flatso 1.0": "40 1/4\"",
         "Super Stroke Flatso 2.0": "40 1/4\"",
         "Super Stroke Flatso 3.0": "40 1/4\"",
@@ -871,7 +871,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 1/4\"",
         "Super Stroke Pistol 3.0": "40 1/4\"",
         "Super Stroke Plus 2.0 XL": "40 1/4\"",
-        "SinkFit": "40 1/4\"",
+        "PXG Sink Fit Skinny": "40 1/4\"",
         "Winn Excell 15\"": "40 1/4\""
       },
       "Straight Steel Chrome" : {
@@ -884,7 +884,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "40 3/4\"",
         "PXG Slant Pistol": "40 3/4\"",
         "PXG Slant Pistol Mid": "40 3/4\"",
-        "PXG XL": "40 3/4\"",
+        "PXG Straight XL": "40 3/4\"",
         "Super Stroke Flatso 1.0": "40 3/4\"",
         "Super Stroke Flatso 2.0": "40 3/4\"",
         "Super Stroke Flatso 3.0": "40 3/4\"",
@@ -893,7 +893,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "40 3/4\"",
         "Super Stroke Pistol 3.0": "40 3/4\"",
         "Super Stroke Plus 2.0 XL": "40 3/4\"",
-        "SinkFit": "40 3/4\"",
+        "PXG Sink Fit Skinny": "40 3/4\"",
         "Winn Excell 15\"": "40 3/4\""
       }
   };
@@ -909,7 +909,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29\"",
         "PXG Slant Pistol": "29\"",
         "PXG Slant Pistol Mid": "29\"",
-        "PXG XL": "35 1/4\"",
+        "PXG Straight XL": "31 1/4\"",
         "Super Stroke Flatso 1.0": "29\"",
         "Super Stroke Flatso 2.0": "29\"",
         "Super Stroke Flatso 3.0": "29\"",
@@ -918,7 +918,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29\"",
         "Super Stroke Pistol 3.0": "29\"",
         "Super Stroke Plus 2.0 XL": "32 1/2\"",
-        "SinkFit": "27\"",
+        "PXG Sink Fit Skinny": "27\"",
         "Winn Excell 15\"": "29\""
       },
       "M16 Straight Chrome" : {
@@ -931,7 +931,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29 1/4\"",
         "PXG Slant Pistol": "29 1/4\"",
         "PXG Slant Pistol Mid": "29 1/4\"",
-        "PXG XL": "36\"",
+        "PXG Straight XL": "36\"",
         "Super Stroke Flatso 1.0": "29 1/4\"",
         "Super Stroke Flatso 2.0": "29 1/4\"",
         "Super Stroke Flatso 3.0": "29 1/4\"",
@@ -940,7 +940,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29 1/4\"",
         "Super Stroke Pistol 3.0": "29 1/4\"",
         "Super Stroke Plus 2.0 XL": "32 1/2\"",
-        "SinkFit": "28\"",
+        "PXG Sink Fit Skinny": "28\"",
         "Winn Excell 15\"": "29 1/4\""
       },
       "Straight Steel Chrome" : {
@@ -953,7 +953,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "31\"",
         "PXG Slant Pistol": "31\"",
         "PXG Slant Pistol Mid": "31\"",
-        "PXG XL": "36\"",
+        "PXG Straight XL": "36\"",
         "Super Stroke Flatso 1.0": "31\"",
         "Super Stroke Flatso 2.0": "31\"",
         "Super Stroke Flatso 3.0": "31\"",
@@ -962,7 +962,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "31\"",
         "Super Stroke Pistol 3.0": "31\"",
         "Super Stroke Plus 2.0 XL": "32 1/2\"",
-        "SinkFit": "28\"",
+        "PXG Sink Fit Skinny": "28\"",
         "Winn Excell 15\"": "31\""
       }
   };
@@ -978,7 +978,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "38 1/2\"",
         "PXG Slant Pistol": "38 1/2\"",
         "PXG Slant Pistol Mid": "38 1/2\"",
-        "PXG XL": "38 1/2\"",
+        "PXG Straight XL": "38 1/2\"",
         "Super Stroke Flatso 1.0": "38 1/2\"",
         "Super Stroke Flatso 2.0": "38 1/2\"",
         "Super Stroke Flatso 3.0": "38 1/2\"",
@@ -987,7 +987,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "38 1/2\"",
         "Super Stroke Pistol 3.0": "38 1/2\"",
         "Super Stroke Plus 2.0 XL": "38 1/2\"",
-        "SinkFit": "38 1/2\"",
+        "PXG Sink Fit Skinny": "38 1/2\"",
         "Winn Excell 15\"": "38 1/2\""
       },
       "M16 Straight Chrome" : {
@@ -1000,7 +1000,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "38 1/2\"",
         "PXG Slant Pistol": "38 1/2\"",
         "PXG Slant Pistol Mid": "38 1/2\"",
-        "PXG XL": "38 1/2\"",
+        "PXG Straight XL": "38 1/2\"",
         "Super Stroke Flatso 1.0": "38 1/2\"",
         "Super Stroke Flatso 2.0": "38 1/2\"",
         "Super Stroke Flatso 3.0": "38 1/2\"",
@@ -1009,7 +1009,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "38 1/2\"",
         "Super Stroke Pistol 3.0": "38 1/2\"",
         "Super Stroke Plus 2.0 XL": "38 1/2\"",
-        "SinkFit": "38 1/2\"",
+        "PXG Sink Fit Skinny": "38 1/2\"",
         "Winn Excell 15\"": "38 1/2\""
       },
       "Straight Steel Chrome" : {
@@ -1022,7 +1022,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "39\"",
         "PXG Slant Pistol": "39\"",
         "PXG Slant Pistol Mid": "39\"",
-        "PXG XL": "39\"",
+        "PXG Straight XL": "39\"",
         "Super Stroke Flatso 1.0": "39\"",
         "Super Stroke Flatso 2.0": "39\"",
         "Super Stroke Flatso 3.0": "39\"",
@@ -1031,7 +1031,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "39\"",
         "Super Stroke Pistol 3.0": "39\"",
         "Super Stroke Plus 2.0 XL": "39\"",
-        "SinkFit": "39\"",
+        "PXG Sink Fit Skinny": "39\"",
         "Winn Excell 15\"": "39\""
       }
   };
@@ -1047,7 +1047,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "27 1/4\"",
         "PXG Slant Pistol": "27 1/4\"",
         "PXG Slant Pistol Mid": "27 1/4\"",
-        "PXG XL": "33 1/2\"",
+        "PXG Straight XL": "33 1/2\"",
         "Super Stroke Flatso 1.0": "27 1/4\"",
         "Super Stroke Flatso 2.0": "27 1/4\"",
         "Super Stroke Flatso 3.0": "27 1/4\"",
@@ -1056,7 +1056,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "27 1/4\"",
         "Super Stroke Pistol 3.0": "27 1/4\"",
         "Super Stroke Plus 2.0 XL": "27 1/4\"",
-        "SinkFit": "30 3/4\"",
+        "PXG Sink Fit Skinny": "30 3/4\"",
         "Winn Excell 15\"": "27 1/4\""
       },
       "M16 Straight Chrome" : {
@@ -1069,7 +1069,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "27 1/4\"",
         "PXG Slant Pistol": "27 1/4\"",
         "PXG Slant Pistol Mid": "27 1/4\"",
-        "PXG XL": "33 1/2\"",
+        "PXG Straight XL": "33 1/2\"",
         "Super Stroke Flatso 1.0": "27 1/4\"",
         "Super Stroke Flatso 2.0": "27 1/4\"",
         "Super Stroke Flatso 3.0": "27 1/4\"",
@@ -1078,7 +1078,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "27 1/4\"",
         "Super Stroke Pistol 3.0": "27 1/4\"",
         "Super Stroke Plus 2.0 XL": "27 1/4\"",
-        "SinkFit": "30 3/4\"",
+        "PXG Sink Fit Skinny": "30 3/4\"",
         "Winn Excell 15\"": "27 1/4\""
       },
       "Straight Steel Chrome" : {
@@ -1091,7 +1091,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": "29 1/4\"",
         "PXG Slant Pistol": "29 1/4\"",
         "PXG Slant Pistol Mid": "29 1/4\"",
-        "PXG XL": "34 1/4\"",
+        "PXG Straight XL": "34 1/4\"",
         "Super Stroke Flatso 1.0": "29 1/4\"",
         "Super Stroke Flatso 2.0": "29 1/4\"",
         "Super Stroke Flatso 3.0": "29 1/4\"",
@@ -1100,7 +1100,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": "29 1/4\"",
         "Super Stroke Pistol 3.0": "29 1/4\"",
         "Super Stroke Plus 2.0 XL": "30 3/4\"",
-        "SinkFit": "26 1/4\"",
+        "PXG Sink Fit Skinny": "26 1/4\"",
         "Winn Excell 15\"": "29 1/4\""
       }
   };
@@ -1134,7 +1134,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '42 1/2"',
         "PXG Slant Pistol": '42 1/2"',
         "PXG Slant Pistol Mid": '42 1/2"',
-        "PXG XL": '42 1/2"',
+        "PXG Straight XL": '42 1/2"',
         "Super Stroke Flatso 1.0": '42 1/2"',
         "Super Stroke Flatso 2.0": '42 1/2"',
         "Super Stroke Flatso 3.0": '42 1/2"',
@@ -1143,7 +1143,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '42 1/2"',
         "Super Stroke Pistol 3.0": '42 1/2"',
         "Super Stroke Plus 2.0 XL": '42 1/2"',
-        "SinkFit": '42 1/2"',
+        "PXG Sink Fit Skinny": '42 1/2"',
         "Winn Excell 15\"": '42 1/2"'
       },
       "M16 Straight Chrome" : {
@@ -1156,7 +1156,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '42 1/2"',
         "PXG Slant Pistol": '42 1/2"',
         "PXG Slant Pistol Mid": '42 1/2"',
-        "PXG XL": '42 1/2"',
+        "PXG Straight XL": '42 1/2"',
         "Super Stroke Flatso 1.0": '42 1/2"',
         "Super Stroke Flatso 2.0": '42 1/2"',
         "Super Stroke Flatso 3.0": '42 1/2"',
@@ -1165,7 +1165,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '42 1/2"',
         "Super Stroke Pistol 3.0": '42 1/2"',
         "Super Stroke Plus 2.0 XL": '42 1/2"',
-        "SinkFit": '42 1/2"',
+        "PXG Sink Fit Skinny": '42 1/2"',
         "Winn Excell 15\"": '42 1/2"'
       },
       "Straight Steel Chrome" : {
@@ -1178,7 +1178,7 @@ export default function PutterLength() {
           "PXG Slant 1.5": '43"',
           "PXG Slant Pistol":  '43"',
           "PXG Slant Pistol Mid":  '43"',
-          "PXG XL": '43"',
+          "PXG Straight XL": '43"',
           "Super Stroke Flatso 1.0": '43"',
           "Super Stroke Flatso 2.0": '43"',
           "Super Stroke Flatso 3.0": '43"',
@@ -1187,7 +1187,7 @@ export default function PutterLength() {
           "Super Stroke Pistol 2.0": '43"',
           "Super Stroke Pistol 3.0": '43"',
           "Super Stroke Plus 2.0 XL": '43"',
-          "SinkFit": '43"',
+          "PXG Sink Fit Skinny": '43"',
           "Winn Excell 15\"": '43"'
       }
   };
@@ -1203,7 +1203,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '31 1/2"',
         "PXG Slant Pistol": '31 1/2"',
         "PXG Slant Pistol Mid": '31 1/2"',       
-        "PXG XL": '38"',
+        "PXG Straight XL": '38"',
         "Super Stroke Flatso 1.0": '31 1/2"',
         "Super Stroke Flatso 2.0": '31 1/2"',
         "Super Stroke Flatso 3.0": '31 1/2"',
@@ -1212,7 +1212,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '31 1/2"',
         "Super Stroke Pistol 3.0": '31 1/2"',
         "Super Stroke Plus 2.0 XL": '34"',
-        "SinkFit": '29"',
+        "PXG Sink Fit Skinny": '29"',
         "Winn Excell 15\"": '31 1/2"'
       },
       "M16 Straight Chrome" : {
@@ -1225,7 +1225,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '31 3/4"',
         "PXG Slant Pistol": '31 3/4"',
         "PXG Slant Pistol Mid": '31 3/4"',
-        "PXG XL": '38 1/4"',
+        "PXG Straight XL": '38 1/4"',
         "Super Stroke Flatso 1.0": '31 3/4"',
         "Super Stroke Flatso 2.0": '31 3/4"',
         "Super Stroke Flatso 3.0": '31 3/4"',
@@ -1234,7 +1234,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '31 3/4"',
         "Super Stroke Pistol 3.0": '31 3/4"',
         "Super Stroke Plus 2.0 XL": '34 1/4"',
-        "SinkFit": '29"',
+        "PXG Sink Fit Skinny": '29"',
         "Winn Excell 15\"": '31 3/4"'
       },
       "Straight Steel Chrome" : {
@@ -1247,7 +1247,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '36"',
         "PXG Slant Pistol": '36"',
         "PXG Slant Pistol Mid": '36"',
-        "PXG XL": '40 1/4"',
+        "PXG Straight XL": '40 1/4"',
         "Super Stroke Flatso 1.0": '36"',
         "Super Stroke Flatso 2.0": '36"',
         "Super Stroke Flatso 3.0": '36"',
@@ -1256,7 +1256,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '36"',
         "Super Stroke Pistol 3.0": '36"',
         "Super Stroke Plus 2.0 XL": '36"',
-        "SinkFit": '28"',
+        "PXG Sink Fit Skinny": '28"',
         "Winn Excell 15\"": '36"'
       }
   };
@@ -1272,7 +1272,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '40 1/4"',
         "PXG Slant Pistol":'40 1/4"',
         "PXG Slant Pistol Mid": '40 1/4"',
-        "PXG XL": '40 1/4"',
+        "PXG Straight XL": '40 1/4"',
         "Super Stroke Flatso 1.0": '40 1/4"',
         "Super Stroke Flatso 2.0": '40 1/4"',
         "Super Stroke Flatso 3.0": '40 1/4"',
@@ -1281,7 +1281,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '40 1/4"',
         "Super Stroke Pistol 3.0": '40 1/4"',
         "Super Stroke Plus 2.0 XL": '40 1/4"',
-        "SinkFit": '40 1/4"',
+        "PXG Sink Fit Skinny": '40 1/4"',
         "Winn Excell 15\"": '40 1/4"'
       },
       "M16 Straight Chrome" : {
@@ -1294,7 +1294,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '40 1/4"',
         "PXG Slant Pistol":'40 1/4"',
         "PXG Slant Pistol Mid": '40 1/4"',
-        "PXG XL": '40 1/4"',
+        "PXG Straight XL": '40 1/4"',
         "Super Stroke Flatso 1.0": '40 1/4"',
         "Super Stroke Flatso 2.0": '40 1/4"',
         "Super Stroke Flatso 3.0": '40 1/4"',
@@ -1303,7 +1303,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '40 1/4"',
         "Super Stroke Pistol 3.0": '40 1/4"',
         "Super Stroke Plus 2.0 XL": '40 1/4"',
-        "SinkFit": '40 1/4"',
+        "PXG Sink Fit Skinny": '40 1/4"',
         "Winn Excell 15\"": '40 1/4"'
       },
       "Straight Steel Chrome" : {
@@ -1316,7 +1316,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '40 3/4"',
         "PXG Slant Pistol": '40 3/4"',
         "PXG Slant Pistol Mid": '40 3/4"',
-        "PXG XL": '40 3/4"',
+        "PXG Straight XL": '40 3/4"',
         "Super Stroke Flatso 1.0": '40 3/4"',
         "Super Stroke Flatso 2.0": '40 3/4"',
         "Super Stroke Flatso 3.0": '40 3/4"',
@@ -1325,7 +1325,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '40 3/4"',
         "Super Stroke Pistol 3.0": '40 3/4"',
         "Super Stroke Plus 2.0 XL": '40 3/4"',
-        "SinkFit": '40 3/4"',
+        "PXG Sink Fit Skinny": '40 3/4"',
         "Winn Excell 15\"": '40 3/4"'
       }
   };
@@ -1341,7 +1341,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '29 1/4"',
         "PXG Slant Pistol": '29 1/4"',
         "PXG Slant Pistol Mid": '29 1/4"',
-        "PXG XL": '35 3/4"',
+        "PXG Straight XL": '35 3/4"',
         "Super Stroke Flatso 1.0": '29 1/4"',
         "Super Stroke Flatso 2.0": '29 1/4"',
         "Super Stroke Flatso 3.0": '29 1/4"',
@@ -1350,7 +1350,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '29 1/4"',
         "Super Stroke Pistol 3.0": '29 1/4"',
         "Super Stroke Plus 2.0 XL": '31 3/4"',
-        "SinkFit": '26 1/2"',
+        "PXG Sink Fit Skinny": '26 1/2"',
         "Winn Excell 15\"": '29 1/4"'
       },
       "M16 Straight Chrome" : {
@@ -1363,7 +1363,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '29 1/2"',
         "PXG Slant Pistol": '29 1/2"',
         "PXG Slant Pistol Mid": '29 1/2"',
-        "PXG XL": '36"',
+        "PXG Straight XL": '36"',
         "Super Stroke Flatso 1.0": '29 1/2"',
         "Super Stroke Flatso 2.0": '29 1/2"',
         "Super Stroke Flatso 3.0": '29 1/2"',
@@ -1372,7 +1372,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '29 1/2"',
         "Super Stroke Pistol 3.0": '29 1/2"',
         "Super Stroke Plus 2.0 XL": '32"',
-        "SinkFit": '27"',
+        "PXG Sink Fit Skinny": '27"',
         "Winn Excell 15\"": '29 1/2"'
       },
       "Straight Steel Chrome" : {
@@ -1385,7 +1385,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '31 3/4"',
         "PXG Slant Pistol": '31 3/4"',
         "PXG Slant Pistol Mid": '31 3/4"',
-        "PXG XL": '38"',
+        "PXG Straight XL": '38"',
         "Super Stroke Flatso 1.0": '31 3/4"',
         "Super Stroke Flatso 2.0": '31 3/4"',
         "Super Stroke Flatso 3.0": '31 3/4"',
@@ -1394,7 +1394,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '31 3/4"',
         "Super Stroke Pistol 3.0": '31 3/4"',
         "Super Stroke Plus 2.0 XL": '33 3/4"',
-        "SinkFit": '27"',
+        "PXG Sink Fit Skinny": '27"',
         "Winn Excell 15\"": '31 3/4"'
       }
   };
@@ -1410,7 +1410,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '27 1/4"',
         "PXG Slant Pistol": '27 1/4"',
         "PXG Slant Pistol Mid": '27 1/4"',
-        "PXG XL": '33 1/2"',
+        "PXG Straight XL": '33 1/2"',
         "Super Stroke Flatso 1.0": '27 1/4"',
         "Super Stroke Flatso 2.0": '27 1/4"',
         "Super Stroke Flatso 3.0": '27 1/4"',
@@ -1419,7 +1419,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '27 1/4"',
         "Super Stroke Pistol 3.0": '27 1/4"',
         "Super Stroke Plus 2.0 XL": '27 1/4"',
-        "SinkFit": '30 3/4"',
+        "PXG Sink Fit Skinny": '30 3/4"',
         "Winn Excell 15\"": '27 1/4"'
     },
       "M16 Straight Chrome" : {
@@ -1432,7 +1432,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '27 1/4"',
         "PXG Slant Pistol": '27 1/4"',
         "PXG Slant Pistol Mid": '27 1/4"',
-        "PXG XL": '33 1/2"',
+        "PXG Straight XL": '33 1/2"',
         "Super Stroke Flatso 1.0": '27 1/4"',
         "Super Stroke Flatso 2.0": '27 1/4"',
         "Super Stroke Flatso 3.0": '27 1/4"',
@@ -1441,7 +1441,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '27 1/4"',
         "Super Stroke Pistol 3.0": '27 1/4"',
         "Super Stroke Plus 2.0 XL": '27 1/4"',
-        "SinkFit": '30 3/4"',
+        "PXG Sink Fit Skinny": '30 3/4"',
         "Winn Excell 15\"": '27 1/4"'
       },
       "Straight Steel Chrome" : {
@@ -1454,7 +1454,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '29 1/4"',
         "PXG Slant Pistol": '29 1/4"',
         "PXG Slant Pistol Mid": '29 1/4"',
-        "PXG XL": '34 1/4"',
+        "PXG Straight XL": '34 1/4"',
         "Super Stroke Flatso 1.0": '29 1/4"',
         "Super Stroke Flatso 2.0": '29 1/4"',
         "Super Stroke Flatso 3.0": '29 1/4"',
@@ -1463,7 +1463,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '29 1/4"',
         "Super Stroke Pistol 3.0": '29 1/4"',
         "Super Stroke Plus 2.0 XL": '30 3/4"',
-        "SinkFit": '26 1/4"',
+        "PXG Sink Fit Skinny": '26 1/4"',
         "Winn Excell 15\"": '29 1/4"'
       }
   };
@@ -1479,7 +1479,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '38 1/2"',
         "PXG Slant Pistol": '38 1/2"',
         "PXG Slant Pistol Mid": '38 1/2"',
-        "PXG XL": '38 1/2"',
+        "PXG Straight XL": '38 1/2"',
         "Super Stroke Flatso 1.0": '38 1/2"',
         "Super Stroke Flatso 2.0": '38 1/2"',
         "Super Stroke Flatso 3.0": '38 1/2"',
@@ -1488,7 +1488,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '38 1/2"',
         "Super Stroke Pistol 3.0": '38 1/2"',
         "Super Stroke Plus 2.0 XL": '38 1/2"',
-        "SinkFit": '38 1/2"',
+        "PXG Sink Fit Skinny": '38 1/2"',
         "Winn Excell 15\"": '38 1/2"'
       },
       "M16 Straight Chrome" : {
@@ -1501,7 +1501,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '38 1/2"',
         "PXG Slant Pistol": '38 1/2"',
         "PXG Slant Pistol Mid": '38 1/2"',
-        "PXG XL": '38 1/2"',
+        "PXG Straight XL": '38 1/2"',
         "Super Stroke Flatso 1.0": '38 1/2"',
         "Super Stroke Flatso 2.0": '38 1/2"',
         "Super Stroke Flatso 3.0": '38 1/2"',
@@ -1510,7 +1510,7 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '38 1/2"',
         "Super Stroke Pistol 3.0": '38 1/2"',
         "Super Stroke Plus 2.0 XL": '38 1/2"',
-        "SinkFit": '38 1/2"',
+        "PXG Sink Fit Skinny": '38 1/2"',
         "Winn Excell 15\"": '38 1/2"'
       },
       "Straight Steel Chrome" : {
@@ -1523,7 +1523,7 @@ export default function PutterLength() {
         "PXG Slant 1.5": '39"',
         "PXG Slant Pistol": '39"',
         "PXG Slant Pistol Mid": '39"',
-        "PXG XL": '39"',
+        "PXG Straight XL": '39"',
         "Super Stroke Flatso 1.0": '39"',
         "Super Stroke Flatso 2.0": '39"',
         "Super Stroke Flatso 3.0": '39"',
@@ -1532,11 +1532,148 @@ export default function PutterLength() {
         "Super Stroke Pistol 2.0": '39"',
         "Super Stroke Pistol 3.0": '39"',
         "Super Stroke Plus 2.0 XL": '39"',
-        "SinkFit": '39"',
+        "PXG Sink Fit Skinny": '39"',
         "Winn Excell 15\"": '39"'
       }
   };
 
+const ZeroTorpedoshaftMaxList = {
+    "M16 Straight Black": {
+        "PXG Straight I": '38 1/2"',
+        "PXG Straight II": '38 1/2"',
+        "PXG Straight III": '38 1/2"',
+        "PXG Pistol I": '38 1/2"',
+        "PXG Pistol II": '38 1/2"',
+        "PXG Pistol III": '38 1/2"',
+        "PXG Slant 1.5": '38 1/2"',
+        "PXG Slant Pistol": '38 1/2"',
+        "PXG Slant Pistol Mid": '38 1/2"',
+        "PXG Straight XL": '38 1/2"',
+        "Super Stroke Flatso 1.0": '38 1/2"',
+        "Super Stroke Flatso 2.0": '38 1/2"',
+        "Super Stroke Flatso 3.0": '38 1/2"',
+        "Super Stroke Fatso 5.0": '38 1/2"',
+        "Super Stroke Pistol 1.0": '38 1/2"',
+        "Super Stroke Pistol 2.0": '38 1/2"',
+        "Super Stroke Pistol 3.0": '38 1/2"',
+        "Super Stroke Plus 2.0 XL": '38 1/2"',
+        "PXG Sink Fit Skinny": '38 1/2"',
+        "Winn Excell 15\"": '38 1/2"'
+    },
+    "M16 Straight Chrome": {
+        "PXG Straight I": '38 1/2"',
+        "PXG Straight II": '38 1/2"',
+        "PXG Straight III": '38 1/2"',
+        "PXG Pistol I": '38 1/2"',
+        "PXG Pistol II": '38 1/2"',
+        "PXG Pistol III": '38 1/2"',
+        "PXG Slant 1.5": '38 1/2"',
+        "PXG Slant Pistol": '38 1/2"',
+        "PXG Slant Pistol Mid": '38 1/2"',
+        "PXG Straight XL": '38 1/2"',
+        "Super Stroke Flatso 1.0": '38 1/2"',
+        "Super Stroke Flatso 2.0": '38 1/2"',
+        "Super Stroke Flatso 3.0": '38 1/2"',
+        "Super Stroke Fatso 5.0": '38 1/2"',
+        "Super Stroke Pistol 1.0": '38 1/2"',
+        "Super Stroke Pistol 2.0": '38 1/2"',
+        "Super Stroke Pistol 3.0": '38 1/2"',
+        "Super Stroke Plus 2.0 XL": '38 1/2"',
+        "PXG Sink Fit Skinny": '38 1/2"',
+        "Winn Excell 15\"": '38 1/2"'
+    },
+    "Straight Steel Chrome": {
+        "PXG Straight I": '39"',
+        "PXG Straight II": '39"',
+        "PXG Straight III": '39"',
+        "PXG Pistol I": '39"',
+        "PXG Pistol II": '39"',
+        "PXG Pistol III": '39"',
+        "PXG Slant 1.5": '39"',
+        "PXG Slant Pistol": '39"',
+        "PXG Slant Pistol Mid": '39"',
+        "PXG Straight XL": '39"',
+        "Super Stroke Flatso 1.0": '39"',
+        "Super Stroke Flatso 2.0": '39"',
+        "Super Stroke Flatso 3.0": '39"',
+        "Super Stroke Fatso 5.0": '39"',
+        "Super Stroke Pistol 1.0": '39"',
+        "Super Stroke Pistol 2.0": '39"',
+        "Super Stroke Pistol 3.0": '39"',
+        "Super Stroke Plus 2.0 XL": '39"',
+        "PXG Sink Fit Skinny": '39"',
+        "Winn Excell 15\"": '39"'
+    }
+};
+
+const ZeroTorpedoshaftMinList = {
+    "M16 Straight Black": {
+        "PXG Straight I": '27 1/4"',
+        "PXG Straight II": '27 1/4"',
+        "PXG Straight III": '27 1/4"',
+        "PXG Pistol I": '27 1/4"',
+        "PXG Pistol II": '27 1/4"',
+        "PXG Pistol III": '27 1/4"',
+        "PXG Slant 1.5": '27 1/4"',
+        "PXG Slant Pistol": '27 1/4"',
+        "PXG Slant Pistol Mid": '27 1/4"',
+        "PXG Straight XL": '33 1/2"',
+        "Super Stroke Flatso 1.0": '27 1/4"',
+        "Super Stroke Flatso 2.0": '27 1/4"',
+        "Super Stroke Flatso 3.0": '27 1/4"',
+        "Super Stroke Fatso 5.0": '27 1/4"',
+        "Super Stroke Pistol 1.0": '27 1/4"',
+        "Super Stroke Pistol 2.0": '27 1/4"',
+        "Super Stroke Pistol 3.0": '27 1/4"',
+        "Super Stroke Plus 2.0 XL": '27 1/4"',
+        "PXG Sink Fit Skinny": '30 3/4"',
+        "Winn Excell 15\"": '27 1/4"'
+    },
+    "M16 Straight Chrome": {
+        "PXG Straight I": '27 1/4"',
+        "PXG Straight II": '27 1/4"',
+        "PXG Straight III": '27 1/4"',
+        "PXG Pistol I": '27 1/4"',
+        "PXG Pistol II": '27 1/4"',
+        "PXG Pistol III": '27 1/4"',
+        "PXG Slant 1.5": '27 1/4"',
+        "PXG Slant Pistol": '27 1/4"',
+        "PXG Slant Pistol Mid": '27 1/4"',
+        "PXG Straight XL": '33 1/2"',
+        "Super Stroke Flatso 1.0": '27 1/4"',
+        "Super Stroke Flatso 2.0": '27 1/4"',
+        "Super Stroke Flatso 3.0": '27 1/4"',
+        "Super Stroke Fatso 5.0": '27 1/4"',
+        "Super Stroke Pistol 1.0": '27 1/4"',
+        "Super Stroke Pistol 2.0": '27 1/4"',
+        "Super Stroke Pistol 3.0": '27 1/4"',
+        "Super Stroke Plus 2.0 XL": '27 1/4"',
+        "PXG Sink Fit Skinny": '30 3/4"',
+        "Winn Excell 15\"": '27 1/4"'
+    },
+    "Straight Steel Chrome": {
+        "PXG Straight I": '29 1/4"',
+        "PXG Straight II": '29 1/4"',
+        "PXG Straight III": '29 1/4"',
+        "PXG Pistol I": '29 1/4"',
+        "PXG Pistol II": '29 1/4"',
+        "PXG Pistol III": '29 1/4"',
+        "PXG Slant 1.5": '29 1/4"',
+        "PXG Slant Pistol": '29 1/4"',
+        "PXG Slant Pistol Mid": '29 1/4"',
+        "PXG Straight XL": '34 1/4"',
+        "Super Stroke Flatso 1.0": '29 1/4"',
+        "Super Stroke Flatso 2.0": '29 1/4"',
+        "Super Stroke Flatso 3.0": '29 1/4"',
+        "Super Stroke Fatso 5.0": '29 1/4"',
+        "Super Stroke Pistol 1.0": '29 1/4"',
+        "Super Stroke Pistol 2.0": '29 1/4"',
+        "Super Stroke Pistol 3.0": '29 1/4"',
+        "Super Stroke Plus 2.0 XL": '30 3/4"',
+        "PXG Sink Fit Skinny": '26 1/4"',
+        "Winn Excell 15\"": '29 1/4"'
+    }
+};
 
 
 
@@ -1600,6 +1737,11 @@ export default function PutterLength() {
         name:"Zero Torque (One & Done)",
         maxList: ZeroDoneshaftMaxList,
         minList: ZeroDoneshaftMinList
+    },
+      ZeroTorpedo: {
+        name:"Zero Torque (Torpedo)",
+        maxList: ZeroTorpedoshaftMaxList,
+        minList: ZeroTorpedoshaftMinList
     },
   }
 
