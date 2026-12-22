@@ -1093,7 +1093,7 @@ const DESERT_CLUB_LENGTHS = {
   "ProjectX PXLZ 6.5 X": { maximum: "38 1/4\"", minimum: "29\"" },
 
   "True Temper Dynamic Gold 105 R": { maximum: "38 1/4\"", minimum: "28\"" },
-  "True Temper Dynamic Gold 105 S": { maximum: "38 1/4\"", minimum: "XX" },
+  "True Temper Dynamic Gold 105 S": { maximum: "38 1/4\"", minimum: "28\"" },
   "True Temper Dynamic Gold 120 S": { maximum: "38 1/4\"", minimum: "28\"" },
   "True Temper Dynamic Gold 120 X": { maximum: "38 1/4\"", minimum: "28\"" },
 
