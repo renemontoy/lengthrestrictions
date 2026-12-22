@@ -28,20 +28,21 @@ export default function DriverLength() {
     "Fujikura Ventus VeloCore+ Red 5 - S": "48\"",
     "Fujikura Ventus VeloCore+ Red 6 - S": "48\"",
 
-    "Grand Bassara 29 L": "48\"",
+    "Fujikura Grand Bassara 29 L": "48\"",
 
     "Graphite Design Tour AD DI 5 - S": "48\"",
     "Graphite Design Tour AD DI 6 - S": "48\"",
+    "Graphite Design Tour AD DI 7 - S": "48\"",
 
-    "Graphite Design Tour AD FI 4 - R2": "48\"",
-    "Graphite Design Tour AD FI 5 - R1": "48\"",
+    "Graphite Design Tour AD FI 4 - A": "48\"",
+    "Graphite Design Tour AD FI 5 - R": "48\"",
     "Graphite Design Tour AD FI 6 - S": "48\"",
     "Graphite Design Tour AD FI 6 - X": "48\"",
     "Graphite Design Tour AD FI 7 - S": "48\"",
     "Graphite Design Tour AD FI 7 - X": "48\"",
 
-    "Graphite Design Tour AD GC 4 - R2": "48\"",
-    "Graphite Design Tour AD GC 5 - R1": "48\"",
+    "Graphite Design Tour AD GC 4 - A": "48\"",
+    "Graphite Design Tour AD GC 5 - R": "48\"",
     "Graphite Design Tour AD GC 5 - S": "48\"",
     "Graphite Design Tour AD GC 6 - S": "48\"",
 
@@ -89,11 +90,11 @@ export default function DriverLength() {
     "MCA Tensei AV X-Link White 75 S": "48\"",
     "MCA Tensei AV X-Link White 75 X": "48\"",
 
-    "Mitsubishi Kai'li Blue 60 - R": "48\"",
-    "Mitsubishi Kai'li Blue 60 - S": "48\"",
-    "Mitsubishi Kai'li Blue 60 - X": "48\"",
-    "Mitsubishi Kai'li Blue 70 - S": "48\"",
-    "Mitsubishi Kai'li Blue 70 - X": "48\"",
+    "MCA Kai'li Blue 60 R": "48\"",
+    "MCA Kai'li Blue 60 S": "48\"",
+    "MCA Kai'li Blue 60 X": "48\"",
+    "MCA Kai'li Blue 70 S": "48\"",
+    "MCA Kai'li Blue 70 X": "48\"",
 
     "Project X Cypher 2.0 40 4.0": "47\"",
     "Project X Cypher 2.0 40 5.0": "48\"",
@@ -113,6 +114,8 @@ export default function DriverLength() {
     "Project X Denali Frost Red 50 5.0": "48\"",
     "Project X Denali Frost Red 50 5.5": "48\"",
     "Project X Denali Frost Red 50 6.0": "48\"",
+    "Project X Denali Frost Red 60 5.5": "48\"",
+    "Project X Denali Frost Red 60 6.0": "48\"",
 
     "Project X HZRDUS GEN5 Black 60 6.0": "48\"",
     "Project X HZRDUS GEN5 Black 60 6.5": "48\"",
@@ -120,14 +123,20 @@ export default function DriverLength() {
     "Project X HZRDUS GEN5 Black 70 6.5": "48\"",
     "Project X HZRDUS GEN5 Black 80 6.5": "48\"",
 
-    "UST LIN-Q Blue CB 55 - A": "48\"",
-    "UST LIN-Q Blue CB 55 - R": "48\"",
-    "UST LIN-Q Blue CB 65 - R": "48\"",
+    "Project X TITAN Black 60 6.0": "48\"",
+    "Project X TITAN Black 60 6.5": "48\"",
+    "Project X TITAN Black 70 6.0": "48\"",
+    "Project X TITAN Black 70 6.5": "48\"",
+    "Project X TITAN Black 80 6.5": "48\"",
 
-    "UST LIN-Q White 65 - S": "48\"",
-    "UST LIN-Q White 65 - X": "48\"",
-    "UST LIN-Q White 75 - S": "48\"",
-    "UST LIN-Q White 75 - X": "48\"",
+    "UST LIN - Q Blue CB 55 - A": "48\"",
+    "UST LIN - Q Blue CB 55 - R": "48\"",
+    "UST LIN - Q Blue CB 65 - R": "48\"",
+
+    "UST LIN - Q White 65 - S": "48\"",
+    "UST LIN - Q White 65 - X": "48\"",
+    "UST LIN - Q White 75 - S": "48\"",
+    "UST LIN - Q White 75 - X": "48\"",
   };
 
   const shaftMinList = {
@@ -157,20 +166,21 @@ export default function DriverLength() {
     "Fujikura Ventus VeloCore+ Red 5 - S": '36 1/4"',
     "Fujikura Ventus VeloCore+ Red 6 - S": '36 1/4"',
 
-    "Grand Bassara 29 L": '35 1/4"',
+    "Fujikura Grand Bassara 29 L": '35 1/4"',
 
     "Graphite Design Tour AD DI 5 - S": '34"',
     "Graphite Design Tour AD DI 6 - S": '34"',
+    "Graphite Design Tour AD DI 7 - S": '34"',
 
-    "Graphite Design Tour AD FI 4 - R2": '42"',
-    "Graphite Design Tour AD FI 5 - R1": '42 1/2"',
+    "Graphite Design Tour AD FI 4 - A": '42"',
+    "Graphite Design Tour AD FI 5 - R": '42 1/2"',
     "Graphite Design Tour AD FI 6 - S": '41"',
     "Graphite Design Tour AD FI 6 - X": '40 1/2"',
     "Graphite Design Tour AD FI 7 - S": '41"',
     "Graphite Design Tour AD FI 7 - X": '40"',
 
-    "Graphite Design Tour AD GC 4 - R2": '41 1/2"',
-    "Graphite Design Tour AD GC 5 - R1": '41"',
+    "Graphite Design Tour AD GC 4 - A": '41 1/2"',
+    "Graphite Design Tour AD GC 5 - R": '41"',
     "Graphite Design Tour AD GC 5 - S": '41"',
     "Graphite Design Tour AD GC 6 - S": '40"',
 
@@ -218,11 +228,11 @@ export default function DriverLength() {
     "MCA Tensei AV X-Link White 75 S": '37 1/2"',
     "MCA Tensei AV X-Link White 75 X": '37 1/2"',
 
-    "Mitsubishi Kai'li Blue 60 - R": '42"',
-    "Mitsubishi Kai'li Blue 60 - S": '41 1/2"',
-    "Mitsubishi Kai'li Blue 60 - X": '41 1/2"',
-    "Mitsubishi Kai'li Blue 70 - S": '41 1/2"',
-    "Mitsubishi Kai'li Blue 70 - X": '41"',
+    "MCA Kai'li Blue 60 R": '42"',
+    "MCA Kai'li Blue 60 S": '41 1/2"',
+    "MCA Kai'li Blue 60 X": '41 1/2"',
+    "MCA Kai'li Blue 70 S": '41 1/2"',
+    "MCA Kai'li Blue 70 X": '41"',
 
     "Project X Cypher 2.0 40 4.0": '35 1/2"',
     "Project X Cypher 2.0 40 5.0": '34 1/4"',
@@ -242,6 +252,8 @@ export default function DriverLength() {
     "Project X Denali Frost Red 50 5.0": '32"',
     "Project X Denali Frost Red 50 5.5": '31 1/2"',
     "Project X Denali Frost Red 50 6.0": '32"',
+    "Project X Denali Frost Red 60 5.5": '31 1/2"',
+    "Project X Denali Frost Red 60 6.0": '32"',
 
     "Project X HZRDUS GEN5 Black 60 6.0": '32"',
     "Project X HZRDUS GEN5 Black 60 6.5": '32 1/2"',
@@ -249,14 +261,20 @@ export default function DriverLength() {
     "Project X HZRDUS GEN5 Black 70 6.5": '34"',
     "Project X HZRDUS GEN5 Black 80 6.5": '34"',
 
-    "UST LIN-Q Blue CB 55 - A": '39 1/2"',
-    "UST LIN-Q Blue CB 55 - R": '39 1/2"',
-    "UST LIN-Q Blue CB 65 - R": '40 1/2"',
+    "Project X TITAN Black 60 6.0": "32\"",
+    "Project X TITAN Black 60 6.5": "32 1/2\"",
+    "Project X TITAN Black 70 6.0": "32\"",
+    "Project X TITAN Black 70 6.5": "34\"",
+    "Project X TITAN Black 80 6.5": "34\"",
 
-    "UST LIN-Q White 65 - S": '39 1/2"',
-    "UST LIN-Q White 65 - X": '38"',
-    "UST LIN-Q White 75 - S": '38 1/2"',
-    "UST LIN-Q White 75 - X": '38 1/2"',
+    "UST LIN - Q Blue CB 55 - A": '39 1/2"',
+    "UST LIN - Q Blue CB 55 - R": '39 1/2"',
+    "UST LIN - Q Blue CB 65 - R": '40 1/2"',
+
+    "UST LIN - Q White 65 - S": '39 1/2"',
+    "UST LIN - Q White 65 - X": '38"',
+    "UST LIN - Q White 75 - S": '38 1/2"',
+    "UST LIN - Q White 75 - X": '38 1/2"',
   };
 
   // --- Estado del formulario ---

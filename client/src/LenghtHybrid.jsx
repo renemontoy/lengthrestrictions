@@ -16,46 +16,47 @@ const CLUBS = [
 // Longitudes por número de hierro y shaft.
 // Las medidas ya incluyen el símbolo de pulgadas para mostrarse directamente.
 const HYBRID_LENGTHS = {
-  "17°": {
-    "Accra iSeries 50i": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
-    "Accra iSeries 60i": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
-    "Accra iSeries 70i": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
-    "Accra iSeries 80i": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
+"17°": {
+    "Accra iSeries 50i Iron - Parallel": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
+    "Accra iSeries 60i Iron - Parallel": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
+    "Accra iSeries 70i Iron - Parallel": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
+    "Accra iSeries 80i Iron - Parallel": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
 
-    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
     "Aerotech SteelFiber Private Reserve 60 A - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
     "Aerotech SteelFiber Private Reserve 70 R - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 R - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 S - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
 
-    "Fujikura Ventus Blue 7 R Hyb": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
-    "Fujikura Ventus Blue 8 S Hyb": { maximum: "43 1/2\"", minimum: "35 1/4\"" },
-    "Fujikura Ventus Blue 9 X Hyb": { maximum: "43 1/2\"", minimum: "34 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 7 R": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 8 S": { maximum: "43 1/2\"", minimum: "35 1/4\"" },
+    "Fujikura Ventus Blue Hybrid 9 X": { maximum: "43 1/2\"", minimum: "34 3/4\"" },
 
-    "Graphite Design Tour AD DI Hyb 85- S": { maximum: "43 1/2\"", minimum: "34 1/4\"" },
-    "Graphite Design Tour AD DI Hyb 85- X": { maximum: "43 1/2\"", minimum: "34 1/4\"" },
-    "Graphite Design Tour AD IZ Hyb 6- R2": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
-    "Graphite Design Tour AD IZ Hyb 7- R": { maximum: "43 1/2\"", minimum: "36\"" },
+    "Graphite Design Tour AD DI Hybrid 85- S": { maximum: "43 1/2\"", minimum: "34 1/4\"" },
+    "Graphite Design Tour AD DI Hybrid 85- X": { maximum: "43 1/2\"", minimum: "34 1/4\"" },
+
+    "Graphite Design Tour AD IZ Hybrid 6- R2": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
+    "Graphite Design Tour AD IZ Hybrid 7- R": { maximum: "43 1/2\"", minimum: "36\"" },
 
     "KBS Max Graphite 45 L- Parallel": { maximum: "42 1/2\"", minimum: "38\"" },
     "KBS Max Graphite 55 A- Parallel": { maximum: "42 1/2\"", minimum: "38\"" },
     "KBS Max Graphite 65 R- Parallel": { maximum: "42 1/2\"", minimum: "38\"" },
 
-    "KBS-TGIGraphite-70-R-Iron": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
-    "KBS-TGIGraphite-80-S-Iron": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+    "KBS TGIGraphite 70 R Iron - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+    "KBS TGIGraphite 80 S Iron - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
 
-    "KBS-Tour-85H-S-Hyb": { maximum: "43 1/2\"", minimum: "33\"" },
-    "KBS-Tour-95H-X-Hyb": { maximum: "43 1/2\"", minimum: "36\"" },
+    "KBS Tour Hybrid 85H S": { maximum: "43 1/2\"", minimum: "33\"" },
+    "KBS Tour Hybrid 95H X": { maximum: "43 1/2\"", minimum: "36\"" },
 
     "MCA Tensei AV X-Link Hybrid Blue 75 R": { maximum: "43 1/2\"", minimum: "35 1/4\"" },
     "MCA Tensei AV X-Link Hybrid Blue 75 S": { maximum: "43 1/2\"", minimum: "35 1/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 S": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 X": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
 
-    "Mitsubishi MMT 50 L- Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
-    "Mitsubishi MMT 60 A- Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
-    "Mitsubishi MMT 70 R- Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
-    "Mitsubishi MMT 80 S- Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
+    "Mitsubishi MMT 50 L Iron - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
+    "Mitsubishi MMT 60 A Iron - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
+    "Mitsubishi MMT 70 R Iron - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
+    "Mitsubishi MMT 80 S Iron - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
 
     "Project X Cypher 2.0 40i 4.0 - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
     "Project X Cypher 2.0 50i 5.0 - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
@@ -65,58 +66,65 @@ const HYBRID_LENGTHS = {
     "Project X Denali Frost Blue Hybrid 70 6.0": { maximum: "43 1/2\"", minimum: "31\"" },
     "Project X Denali Frost Blue Hybrid 80 6.5": { maximum: "43 1/2\"", minimum: "33\"" },
 
-    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "43 1/2\"", minimum: "35 1/2\"" },
     "Project X Denali Silver 50i 4.0 - Parallel": { maximum: "42 1/2\"", minimum: "32 1/2\"" },
     "Project X Denali Silver 60i 5.0 - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
     "Project X Denali Silver 70i 5.5 - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
     "Project X Denali Silver 80i 6.0 - Parallel": { maximum: "43 1/2\"", minimum: "35 1/2\"" },
+    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "43 1/2\"", minimum: "35 1/2\"" },
 
-    "UST Recoil 55 Dart F1- L": { maximum: "42 1/2\"", minimum: "33\"" },
-    "UST Recoil 65 Dart F2- A": { maximum: "42 1/2\"", minimum: "33\"" },
-    "UST Recoil 75 Dart F3- R": { maximum: "42 1/2\"", minimum: "33\"" },
-    "UST Recoil 75 Dart F4- S": { maximum: "42 1/2\"", minimum: "33\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.0": { maximum: "42 3/4\"", minimum: "30 3/4\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.5": { maximum: "42 3/4\"", minimum: "30 3/4\"" },
+
+    "Project X TITAN Black Hybrid 80 6.0": { maximum: "42 3/4\"", minimum: "30 3/4\"" },
+    "Project X TITAN Black Hybrid 90 6.5": { maximum: "42 3/4\"", minimum: "30 3/4\"" },
+
+    "UST Recoil 55 Dart F1- L Iron - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
+    "UST Recoil 65 Dart F2- A Iron - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
+    "UST Recoil 75 Dart F3- R Iron - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
+    "UST Recoil 75 Dart F4- S Iron - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
   },
 
   "19°": {
-    "Accra iSeries 50i": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
-    "Accra iSeries 60i": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
-    "Accra iSeries 70i": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
-    "Accra iSeries 80i": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
+    "Accra iSeries 50i Iron - Parallel": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
+    "Accra iSeries 60i Iron - Parallel": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
+    "Accra iSeries 70i Iron - Parallel": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
+    "Accra iSeries 80i Iron - Parallel": { maximum: "42 1/2\"", minimum: "36 1/4\"" },
 
-    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
     "Aerotech SteelFiber Private Reserve 60 A - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
     "Aerotech SteelFiber Private Reserve 70 R - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 R - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 S - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
 
-    "Fujikura Ventus Blue 7 R Hyb": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
-    "Fujikura Ventus Blue 8 S Hyb": { maximum: "43 1/2\"", minimum: "35 1/4\"" },
-    "Fujikura Ventus Blue 9 X Hyb": { maximum: "43 1/2\"", minimum: "34 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 7 R": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 8 S": { maximum: "43 1/2\"", minimum: "35 1/4\"" },
+    "Fujikura Ventus Blue Hybrid 9 X": { maximum: "43 1/2\"", minimum: "34 3/4\"" },
 
-    "Graphite Design Tour AD DI Hyb 85- S": { maximum: "43 1/2\"", minimum: "34 1/4\"" },
-    "Graphite Design Tour AD DI Hyb 85- X": { maximum: "43 1/2\"", minimum: "34 1/4\"" },
-    "Graphite Design Tour AD IZ Hyb 6- R2": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
-    "Graphite Design Tour AD IZ Hyb 7- R": { maximum: "43 1/2\"", minimum: "36\"" },
+    "Graphite Design Tour AD DI Hybrid 85- S": { maximum: "43 1/2\"", minimum: "34 1/4\"" },
+    "Graphite Design Tour AD DI Hybrid 85- X": { maximum: "43 1/2\"", minimum: "34 1/4\"" },
+
+    "Graphite Design Tour AD IZ Hybrid 6- R2": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
+    "Graphite Design Tour AD IZ Hybrid 7- R": { maximum: "43 1/2\"", minimum: "36\"" },
 
     "KBS Max Graphite 45 L- Parallel": { maximum: "42 1/2\"", minimum: "38\"" },
     "KBS Max Graphite 55 A- Parallel": { maximum: "42 1/2\"", minimum: "38\"" },
     "KBS Max Graphite 65 R- Parallel": { maximum: "42 1/2\"", minimum: "38\"" },
 
-    "KBS-TGIGraphite-70-R-Iron": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
-    "KBS-TGIGraphite-80-S-Iron": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+    "KBS TGIGraphite 70 R Iron - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+    "KBS TGIGraphite 80 S Iron - Parallel": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
 
-    "KBS-Tour-85H-S-Hyb": { maximum: "43 1/2\"", minimum: "33\"" },
-    "KBS-Tour-95H-X-Hyb": { maximum: "43 1/2\"", minimum: "36\"" },
+    "KBS Tour Hybrid 85H S": { maximum: "43 1/2\"", minimum: "33\"" },
+    "KBS Tour Hybrid 95H X": { maximum: "43 1/2\"", minimum: "36\"" },
 
     "MCA Tensei AV X-Link Hybrid Blue 75 R": { maximum: "43 1/2\"", minimum: "35 1/4\"" },
     "MCA Tensei AV X-Link Hybrid Blue 75 S": { maximum: "43 1/2\"", minimum: "35 1/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 S": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 X": { maximum: "43 1/2\"", minimum: "35 3/4\"" },
 
-    "Mitsubishi MMT 50 L- Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
-    "Mitsubishi MMT 60 A- Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
-    "Mitsubishi MMT 70 R- Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
-    "Mitsubishi MMT 80 S- Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
+    "Mitsubishi MMT 50 L Iron - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
+    "Mitsubishi MMT 60 A Iron - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
+    "Mitsubishi MMT 70 R Iron - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
+    "Mitsubishi MMT 80 S Iron - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
 
     "Project X Cypher 2.0 40i 4.0 - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
     "Project X Cypher 2.0 50i 5.0 - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
@@ -126,58 +134,65 @@ const HYBRID_LENGTHS = {
     "Project X Denali Frost Blue Hybrid 70 6.0": { maximum: "43 1/2\"", minimum: "31\"" },
     "Project X Denali Frost Blue Hybrid 80 6.5": { maximum: "43 1/2\"", minimum: "33\"" },
 
-    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "43 1/2\"", minimum: "35 1/2\"" },
     "Project X Denali Silver 50i 4.0 - Parallel": { maximum: "42 1/2\"", minimum: "32 1/2\"" },
     "Project X Denali Silver 60i 5.0 - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
     "Project X Denali Silver 70i 5.5 - Parallel": { maximum: "43 1/2\"", minimum: "36 1/2\"" },
     "Project X Denali Silver 80i 6.0 - Parallel": { maximum: "43 1/2\"", minimum: "35 1/2\"" },
+    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "43 1/2\"", minimum: "35 1/2\"" },
 
-    "UST Recoil 55 Dart F1- L": { maximum: "42 1/2\"", minimum: "33\"" },
-    "UST Recoil 65 Dart F2- A": { maximum: "42 1/2\"", minimum: "33\"" },
-    "UST Recoil 75 Dart F3- R": { maximum: "42 1/2\"", minimum: "33\"" },
-    "UST Recoil 75 Dart F4- S": { maximum: "42 1/2\"", minimum: "33\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.0": { maximum: "42 3/4\"", minimum: "30 3/4\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.5": { maximum: "42 3/4\"", minimum: "30 3/4\"" },
+
+    "Project X TITAN Black Hybrid 80 6.0": { maximum: "42 3/4\"", minimum: "30 3/4\"" },
+    "Project X TITAN Black Hybrid 90 6.5": { maximum: "42 3/4\"", minimum: "30 3/4\"" },
+
+    "UST Recoil 55 Dart F1- L Iron - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
+    "UST Recoil 65 Dart F2- A Iron - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
+    "UST Recoil 75 Dart F3- R Iron - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
+    "UST Recoil 75 Dart F4- S Iron - Parallel": { maximum: "42 1/2\"", minimum: "33\"" },
   },
 
   "22°": {
-    "Accra iSeries 50i": { maximum: "42\"", minimum: "35 3/4\"" },
-    "Accra iSeries 60i": { maximum: "42\"", minimum: "35 3/4\"" },
-    "Accra iSeries 70i": { maximum: "42\"", minimum: "35 3/4\"" },
-    "Accra iSeries 80i": { maximum: "42\"", minimum: "35 3/4\"" },
+    "Accra iSeries 50i Iron - Parallel": { maximum: "42\"", minimum: "35 3/4\"" },
+    "Accra iSeries 60i Iron - Parallel": { maximum: "42\"", minimum: "35 3/4\"" },
+    "Accra iSeries 70i Iron - Parallel": { maximum: "42\"", minimum: "35 3/4\"" },
+    "Accra iSeries 80i Iron - Parallel": { maximum: "42\"", minimum: "35 3/4\"" },
 
-    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
     "Aerotech SteelFiber Private Reserve 60 A - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
     "Aerotech SteelFiber Private Reserve 70 R - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
     "Aerotech SteelFiber Private Reserve 95 R - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
     "Aerotech SteelFiber Private Reserve 95 S - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
+    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
 
-    "Fujikura Ventus Blue 7 R Hyb": { maximum: "43\"", minimum: "35 1/4\"" },
-    "Fujikura Ventus Blue 8 S Hyb": { maximum: "43\"", minimum: "34 3/4\"" },
-    "Fujikura Ventus Blue 9 X Hyb": { maximum: "43\"", minimum: "34 1/4\"" },
+    "Fujikura Ventus Blue Hybrid 7 R": { maximum: "43\"", minimum: "35 1/4\"" },
+    "Fujikura Ventus Blue Hybrid 8 S": { maximum: "43\"", minimum: "34 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 9 X": { maximum: "43\"", minimum: "34 1/4\"" },
 
-    "Graphite Design Tour AD DI Hyb 85- S": { maximum: "43\"", minimum: "33 3/4\"" },
-    "Graphite Design Tour AD DI Hyb 85- X": { maximum: "43\"", minimum: "33 3/4\"" },
-    "Graphite Design Tour AD IZ Hyb 6- R2": { maximum: "43\"", minimum: "35 1/4\"" },
-    "Graphite Design Tour AD IZ Hyb 7- R": { maximum: "43\"", minimum: "35 1/2\"" },
+    "Graphite Design Tour AD DI Hybrid 85- S": { maximum: "43\"", minimum: "33 3/4\"" },
+    "Graphite Design Tour AD DI Hybrid 85- X": { maximum: "43\"", minimum: "33 3/4\"" },
+
+    "Graphite Design Tour AD IZ Hybrid 6- R2": { maximum: "43\"", minimum: "35 1/4\"" },
+    "Graphite Design Tour AD IZ Hybrid 7- R": { maximum: "43\"", minimum: "35 1/2\"" },
 
     "KBS Max Graphite 45 L- Parallel": { maximum: "42\"", minimum: "37 1/2\"" },
     "KBS Max Graphite 55 A- Parallel": { maximum: "42\"", minimum: "37 1/2\"" },
     "KBS Max Graphite 65 R- Parallel": { maximum: "42\"", minimum: "37 1/2\"" },
 
-    "KBS-TGIGraphite-70-R-Iron": { maximum: "42\"", minimum: "32 3/4\"" },
-    "KBS-TGIGraphite-80-S-Iron": { maximum: "42\"", minimum: "32 3/4\"" },
+    "KBS TGIGraphite 70 R Iron - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
+    "KBS TGIGraphite 80 S Iron - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
 
-    "KBS-Tour-85H-S-Hyb": { maximum: "43\"", minimum: "32 1/2\"" },
-    "KBS-Tour-95H-X-Hyb": { maximum: "43\"", minimum: "35 1/2\"" },
+    "KBS Tour Hybrid 85H S": { maximum: "43\"", minimum: "32 1/2\"" },
+    "KBS Tour Hybrid 95H X": { maximum: "43\"", minimum: "35 1/2\"" },
 
     "MCA Tensei AV X-Link Hybrid Blue 75 R": { maximum: "43\"", minimum: "34 3/4\"" },
     "MCA Tensei AV X-Link Hybrid Blue 75 S": { maximum: "43\"", minimum: "34 3/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 S": { maximum: "43\"", minimum: "35 1/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 X": { maximum: "43\"", minimum: "35 1/4\"" },
 
-    "Mitsubishi MMT 50 L- Parallel": { maximum: "43\"", minimum: "36\"" },
-    "Mitsubishi MMT 60 A- Parallel": { maximum: "43\"", minimum: "36\"" },
-    "Mitsubishi MMT 70 R- Parallel": { maximum: "43\"", minimum: "36\"" },
-    "Mitsubishi MMT 80 S- Parallel": { maximum: "43\"", minimum: "36\"" },
+    "Mitsubishi MMT 50 L Iron - Parallel": { maximum: "43\"", minimum: "36\"" },
+    "Mitsubishi MMT 60 A Iron - Parallel": { maximum: "43\"", minimum: "36\"" },
+    "Mitsubishi MMT 70 R Iron - Parallel": { maximum: "43\"", minimum: "36\"" },
+    "Mitsubishi MMT 80 S Iron - Parallel": { maximum: "43\"", minimum: "36\"" },
 
     "Project X Cypher 2.0 40i 4.0 - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
     "Project X Cypher 2.0 50i 5.0 - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
@@ -187,58 +202,65 @@ const HYBRID_LENGTHS = {
     "Project X Denali Frost Blue Hybrid 70 6.0": { maximum: "43\"", minimum: "30 1/2\"" },
     "Project X Denali Frost Blue Hybrid 80 6.5": { maximum: "43\"", minimum: "32 1/2\"" },
 
-    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "43\"", minimum: "35\"" },
     "Project X Denali Silver 50i 4.0 - Parallel": { maximum: "42\"", minimum: "32\"" },
     "Project X Denali Silver 60i 5.0 - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
     "Project X Denali Silver 70i 5.5 - Parallel": { maximum: "43\"", minimum: "36\"" },
     "Project X Denali Silver 80i 6.0 - Parallel": { maximum: "43\"", minimum: "35\"" },
+    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "43\"", minimum: "35\"" },
 
-    "UST Recoil 55 Dart F1- L": { maximum: "42\"", minimum: "32 1/2\"" },
-    "UST Recoil 65 Dart F2- A": { maximum: "42\"", minimum: "32 1/2\"" },
-    "UST Recoil 75 Dart F3- R": { maximum: "42\"", minimum: "32 1/2\"" },
-    "UST Recoil 75 Dart F4- S": { maximum: "42\"", minimum: "32 1/2\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.0": { maximum: "42 1/4\"", minimum: "30 1/4\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.5": { maximum: "42 1/4\"", minimum: "30 1/4\"" },
+
+    "Project X TITAN Black Hybrid 80 6.0": { maximum: "42 1/4\"", minimum: "30 1/4\"" },
+    "Project X TITAN Black Hybrid 90 6.5": { maximum: "42 1/4\"", minimum: "30 1/4\"" },
+
+    "UST Recoil 55 Dart F1- L Iron - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
+    "UST Recoil 65 Dart F2- A Iron - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
+    "UST Recoil 75 Dart F3- R Iron - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
+    "UST Recoil 75 Dart F4- S Iron - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
   },
 
   "25°": {
-    "Accra iSeries 50i": { maximum: "42\"", minimum: "35 3/4\"" },
-    "Accra iSeries 60i": { maximum: "42\"", minimum: "35 3/4\"" },
-    "Accra iSeries 70i": { maximum: "42\"", minimum: "35 3/4\"" },
-    "Accra iSeries 80i": { maximum: "42\"", minimum: "35 3/4\"" },
+    "Accra iSeries 50i Iron - Parallel": { maximum: "42\"", minimum: "35 3/4\"" },
+    "Accra iSeries 60i Iron - Parallel": { maximum: "42\"", minimum: "35 3/4\"" },
+    "Accra iSeries 70i Iron - Parallel": { maximum: "42\"", minimum: "35 3/4\"" },
+    "Accra iSeries 80i Iron - Parallel": { maximum: "42\"", minimum: "35 3/4\"" },
 
-    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
     "Aerotech SteelFiber Private Reserve 60 A - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
     "Aerotech SteelFiber Private Reserve 70 R - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
     "Aerotech SteelFiber Private Reserve 95 R - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
     "Aerotech SteelFiber Private Reserve 95 S - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
+    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
 
-    "Fujikura Ventus Blue 7 R Hyb": { maximum: "43\"", minimum: "35 1/4\"" },
-    "Fujikura Ventus Blue 8 S Hyb": { maximum: "43\"", minimum: "34 3/4\"" },
-    "Fujikura Ventus Blue 9 X Hyb": { maximum: "43\"", minimum: "34 1/4\"" },
+    "Fujikura Ventus Blue Hybrid 7 R": { maximum: "43\"", minimum: "35 1/4\"" },
+    "Fujikura Ventus Blue Hybrid 8 S": { maximum: "43\"", minimum: "34 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 9 X": { maximum: "43\"", minimum: "34 1/4\"" },
 
-    "Graphite Design Tour AD DI Hyb 85- S": { maximum: "43\"", minimum: "33 3/4\"" },
-    "Graphite Design Tour AD DI Hyb 85- X": { maximum: "43\"", minimum: "33 3/4\"" },
-    "Graphite Design Tour AD IZ Hyb 6- R2": { maximum: "43\"", minimum: "35 1/4\"" },
-    "Graphite Design Tour AD IZ Hyb 7- R": { maximum: "43\"", minimum: "35 1/2\"" },
+    "Graphite Design Tour AD DI Hybrid 85- S": { maximum: "43\"", minimum: "33 3/4\"" },
+    "Graphite Design Tour AD DI Hybrid 85- X": { maximum: "43\"", minimum: "33 3/4\"" },
+
+    "Graphite Design Tour AD IZ Hybrid 6- R2": { maximum: "43\"", minimum: "35 1/4\"" },
+    "Graphite Design Tour AD IZ Hybrid 7- R": { maximum: "43\"", minimum: "35 1/2\"" },
 
     "KBS Max Graphite 45 L- Parallel": { maximum: "42\"", minimum: "37 1/2\"" },
     "KBS Max Graphite 55 A- Parallel": { maximum: "42\"", minimum: "37 1/2\"" },
     "KBS Max Graphite 65 R- Parallel": { maximum: "42\"", minimum: "37 1/2\"" },
 
-    "KBS-TGIGraphite-70-R-Iron": { maximum: "42\"", minimum: "32 3/4\"" },
-    "KBS-TGIGraphite-80-S-Iron": { maximum: "42\"", minimum: "32 3/4\"" },
+    "KBS TGIGraphite 70 R Iron - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
+    "KBS TGIGraphite 80 S Iron - Parallel": { maximum: "42\"", minimum: "32 3/4\"" },
 
-    "KBS-Tour-85H-S-Hyb": { maximum: "43\"", minimum: "32 1/2\"" },
-    "KBS-Tour-95H-X-Hyb": { maximum: "43\"", minimum: "35 1/2\"" },
+    "KBS Tour Hybrid 85H S": { maximum: "43\"", minimum: "32 1/2\"" },
+    "KBS Tour Hybrid 95H X": { maximum: "43\"", minimum: "35 1/2\"" },
 
     "MCA Tensei AV X-Link Hybrid Blue 75 R": { maximum: "43\"", minimum: "34 3/4\"" },
     "MCA Tensei AV X-Link Hybrid Blue 75 S": { maximum: "43\"", minimum: "34 3/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 S": { maximum: "43\"", minimum: "35 1/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 X": { maximum: "43\"", minimum: "35 1/4\"" },
 
-    "Mitsubishi MMT 50 L- Parallel": { maximum: "43\"", minimum: "36\"" },
-    "Mitsubishi MMT 60 A- Parallel": { maximum: "43\"", minimum: "36\"" },
-    "Mitsubishi MMT 70 R- Parallel": { maximum: "43\"", minimum: "36\"" },
-    "Mitsubishi MMT 80 S- Parallel": { maximum: "43\"", minimum: "36\"" },
+    "Mitsubishi MMT 50 L Iron - Parallel": { maximum: "43\"", minimum: "36\"" },
+    "Mitsubishi MMT 60 A Iron - Parallel": { maximum: "43\"", minimum: "36\"" },
+    "Mitsubishi MMT 70 R Iron - Parallel": { maximum: "43\"", minimum: "36\"" },
+    "Mitsubishi MMT 80 S Iron - Parallel": { maximum: "43\"", minimum: "36\"" },
 
     "Project X Cypher 2.0 40i 4.0 - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
     "Project X Cypher 2.0 50i 5.0 - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
@@ -248,57 +270,65 @@ const HYBRID_LENGTHS = {
     "Project X Denali Frost Blue Hybrid 70 6.0": { maximum: "43\"", minimum: "30 1/2\"" },
     "Project X Denali Frost Blue Hybrid 80 6.5": { maximum: "43\"", minimum: "32 1/2\"" },
 
-    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "43\"", minimum: "35\"" },
     "Project X Denali Silver 50i 4.0 - Parallel": { maximum: "42\"", minimum: "32\"" },
     "Project X Denali Silver 60i 5.0 - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
     "Project X Denali Silver 70i 5.5 - Parallel": { maximum: "43\"", minimum: "36\"" },
     "Project X Denali Silver 80i 6.0 - Parallel": { maximum: "43\"", minimum: "35\"" },
+    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "43\"", minimum: "35\"" },
 
-    "UST Recoil 55 Dart F1- L": { maximum: "42\"", minimum: "32 1/2\"" },
-    "UST Recoil 65 Dart F2- A": { maximum: "42\"", minimum: "32 1/2\"" },
-    "UST Recoil 75 Dart F3- R": { maximum: "42\"", minimum: "32 1/2\"" },
-    "UST Recoil 75 Dart F4- S": { maximum: "42\"", minimum: "32 1/2\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.0": { maximum: "42 1/4\"", minimum: "30 1/4\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.5": { maximum: "42 1/4\"", minimum: "30 1/4\"" },
+
+    "Project X TITAN Black Hybrid 80 6.0": { maximum: "42 1/4\"", minimum: "30 1/4\"" },
+    "Project X TITAN Black Hybrid 90 6.5": { maximum: "42 1/4\"", minimum: "30 1/4\"" },
+
+    "UST Recoil 55 Dart F1- L Iron - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
+    "UST Recoil 65 Dart F2- A Iron - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
+    "UST Recoil 75 Dart F3- R Iron - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
+    "UST Recoil 75 Dart F4- S Iron - Parallel": { maximum: "42\"", minimum: "32 1/2\"" },
   },
-  "28°": {
-    "Accra iSeries 50i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
-    "Accra iSeries 60i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
-    "Accra iSeries 70i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
-    "Accra iSeries 80i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
 
-    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+  "28°": {
+    "Accra iSeries 50i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 60i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 70i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 80i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+
     "Aerotech SteelFiber Private Reserve 60 A - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 70 R - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 R - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 S - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
 
-    "Fujikura Ventus Blue 7 R Hyb": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
-    "Fujikura Ventus Blue 8 S Hyb": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
-    "Fujikura Ventus Blue 9 X Hyb": { maximum: "42 1/2\"", minimum: "33 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 7 R": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 8 S": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
+    "Fujikura Ventus Blue Hybrid 9 X": { maximum: "42 1/2\"", minimum: "33 3/4\"" },
 
-    "Graphite Design Tour AD DI Hyb 85- S": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
-    "Graphite Design Tour AD DI Hyb 85- X": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
-    "Graphite Design Tour AD IZ Hyb 6- R2": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
-    "Graphite Design Tour AD IZ Hyb 7- R": { maximum: "42 1/2\"", minimum: "35\"" },
+    "Graphite Design Tour AD DI Hybrid 85- S": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+    "Graphite Design Tour AD DI Hybrid 85- X": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+
+    "Graphite Design Tour AD IZ Hybrid 6- R2": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
+    "Graphite Design Tour AD IZ Hybrid 7- R": { maximum: "42 1/2\"", minimum: "35\"" },
 
     "KBS Max Graphite 45 L- Parallel": { maximum: "41 1/2\"", minimum: "37\"" },
     "KBS Max Graphite 55 A- Parallel": { maximum: "41 1/2\"", minimum: "37\"" },
     "KBS Max Graphite 65 R- Parallel": { maximum: "41 1/2\"", minimum: "37\"" },
 
-    "KBS-TGIGraphite-70-R-Iron": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
-    "KBS-TGIGraphite-80-S-Iron": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+    "KBS TGIGraphite 70 R Iron - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+    "KBS TGIGraphite 80 S Iron - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
 
-    "KBS-Tour-85H-S-Hyb": { maximum: "42 1/2\"", minimum: "32\"" },
-    "KBS-Tour-95H-X-Hyb": { maximum: "42 1/2\"", minimum: "35\"" },
+    "KBS Tour Hybrid 85H S": { maximum: "42 1/2\"", minimum: "32\"" },
+    "KBS Tour Hybrid 95H X": { maximum: "42 1/2\"", minimum: "35\"" },
 
     "MCA Tensei AV X-Link Hybrid Blue 75 R": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
     "MCA Tensei AV X-Link Hybrid Blue 75 S": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 S": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 X": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
 
-    "Mitsubishi MMT 50 L- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
-    "Mitsubishi MMT 60 A- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
-    "Mitsubishi MMT 70 R- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
-    "Mitsubishi MMT 80 S- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 50 L Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 60 A Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 70 R Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 80 S Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
 
     "Project X Cypher 2.0 40i 4.0 - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
     "Project X Cypher 2.0 50i 5.0 - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
@@ -308,58 +338,65 @@ const HYBRID_LENGTHS = {
     "Project X Denali Frost Blue Hybrid 70 6.0": { maximum: "42 1/2\"", minimum: "30\"" },
     "Project X Denali Frost Blue Hybrid 80 6.5": { maximum: "42 1/2\"", minimum: "32\"" },
 
-    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "42 1/2\"", minimum: "34 1/2\"" },
     "Project X Denali Silver 50i 4.0 - Parallel": { maximum: "41 1/2\"", minimum: "31 1/2\"" },
     "Project X Denali Silver 60i 5.0 - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
     "Project X Denali Silver 70i 5.5 - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
     "Project X Denali Silver 80i 6.0 - Parallel": { maximum: "42 1/2\"", minimum: "34 1/2\"" },
+    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "42 1/2\"", minimum: "34 1/2\"" },
 
-    "UST Recoil 55 Dart F1- L": { maximum: "41 1/2\"", minimum: "32\"" },
-    "UST Recoil 65 Dart F2- A": { maximum: "41 1/2\"", minimum: "32\"" },
-    "UST Recoil 75 Dart F3- R": { maximum: "41 1/2\"", minimum: "32\"" },
-    "UST Recoil 75 Dart F4- S": { maximum: "41 1/2\"", minimum: "32\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.0": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.5": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+
+    "Project X TITAN Black Hybrid 80 6.0": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+    "Project X TITAN Black Hybrid 90 6.5": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+
+    "UST Recoil 55 Dart F1- L Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
+    "UST Recoil 65 Dart F2- A Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
+    "UST Recoil 75 Dart F3- R Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
+    "UST Recoil 75 Dart F4- S Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
   },
 
   "31°": {
-    "Accra iSeries 50i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
-    "Accra iSeries 60i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
-    "Accra iSeries 70i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
-    "Accra iSeries 80i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 50i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 60i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 70i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 80i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
 
-    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 60 A - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 70 R - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 R - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 S - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
 
-    "Fujikura Ventus Blue 7 R Hyb": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
-    "Fujikura Ventus Blue 8 S Hyb": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
-    "Fujikura Ventus Blue 9 X Hyb": { maximum: "42 1/2\"", minimum: "33 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 7 R": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 8 S": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
+    "Fujikura Ventus Blue Hybrid 9 X": { maximum: "42 1/2\"", minimum: "33 3/4\"" },
 
-    "Graphite Design Tour AD DI Hyb 85- S": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
-    "Graphite Design Tour AD DI Hyb 85- X": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
-    "Graphite Design Tour AD IZ Hyb 6- R2": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
-    "Graphite Design Tour AD IZ Hyb 7- R": { maximum: "42 1/2\"", minimum: "35\"" },
+    "Graphite Design Tour AD DI Hybrid 85- S": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+    "Graphite Design Tour AD DI Hybrid 85- X": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+
+    "Graphite Design Tour AD IZ Hybrid 6- R2": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
+    "Graphite Design Tour AD IZ Hybrid 7- R": { maximum: "42 1/2\"", minimum: "35\"" },
 
     "KBS Max Graphite 45 L- Parallel": { maximum: "41 1/2\"", minimum: "37\"" },
     "KBS Max Graphite 55 A- Parallel": { maximum: "41 1/2\"", minimum: "37\"" },
     "KBS Max Graphite 65 R- Parallel": { maximum: "41 1/2\"", minimum: "37\"" },
 
-    "KBS-TGIGraphite-70-R-Iron": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
-    "KBS-TGIGraphite-80-S-Iron": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+    "KBS TGIGraphite 70 R Iron - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+    "KBS TGIGraphite 80 S Iron - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
 
-    "KBS-Tour-85H-S-Hyb": { maximum: "42 1/2\"", minimum: "32\"" },
-    "KBS-Tour-95H-X-Hyb": { maximum: "42 1/2\"", minimum: "35\"" },
+    "KBS Tour Hybrid 85H S": { maximum: "42 1/2\"", minimum: "32\"" },
+    "KBS Tour Hybrid 95H X": { maximum: "42 1/2\"", minimum: "35\"" },
 
     "MCA Tensei AV X-Link Hybrid Blue 75 R": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
     "MCA Tensei AV X-Link Hybrid Blue 75 S": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 S": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 X": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
 
-    "Mitsubishi MMT 50 L- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
-    "Mitsubishi MMT 60 A- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
-    "Mitsubishi MMT 70 R- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
-    "Mitsubishi MMT 80 S- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 50 L Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 60 A Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 70 R Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 80 S Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
 
     "Project X Cypher 2.0 40i 4.0 - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
     "Project X Cypher 2.0 50i 5.0 - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
@@ -369,58 +406,65 @@ const HYBRID_LENGTHS = {
     "Project X Denali Frost Blue Hybrid 70 6.0": { maximum: "42 1/2\"", minimum: "30\"" },
     "Project X Denali Frost Blue Hybrid 80 6.5": { maximum: "42 1/2\"", minimum: "32\"" },
 
-    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "42 1/2\"", minimum: "34 1/2\"" },
     "Project X Denali Silver 50i 4.0 - Parallel": { maximum: "41 1/2\"", minimum: "31 1/2\"" },
     "Project X Denali Silver 60i 5.0 - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
     "Project X Denali Silver 70i 5.5 - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
     "Project X Denali Silver 80i 6.0 - Parallel": { maximum: "42 1/2\"", minimum: "34 1/2\"" },
+    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "42 1/2\"", minimum: "34 1/2\"" },
 
-    "UST Recoil 55 Dart F1- L": { maximum: "41 1/2\"", minimum: "32\"" },
-    "UST Recoil 65 Dart F2- A": { maximum: "41 1/2\"", minimum: "32\"" },
-    "UST Recoil 75 Dart F3- R": { maximum: "41 1/2\"", minimum: "32\"" },
-    "UST Recoil 75 Dart F4- S": { maximum: "41 1/2\"", minimum: "32\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.0": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.5": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+
+    "Project X TITAN Black Hybrid 80 6.0": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+    "Project X TITAN Black Hybrid 90 6.5": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+
+    "UST Recoil 55 Dart F1- L Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
+    "UST Recoil 65 Dart F2- A Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
+    "UST Recoil 75 Dart F3- R Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
+    "UST Recoil 75 Dart F4- S Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
   },
  
   "34°": {
-    "Accra iSeries 50i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
-    "Accra iSeries 60i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
-    "Accra iSeries 70i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
-    "Accra iSeries 80i": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 50i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 60i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 70i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
+    "Accra iSeries 80i Iron - Parallel": { maximum: "41 1/2\"", minimum: "35 1/4\"" },
 
-    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 60 A - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 70 R - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 R - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
     "Aerotech SteelFiber Private Reserve 95 S - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+    "Aerotech SteelFiber Private Reserve 110 S - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
 
-    "Fujikura Ventus Blue 7 R Hyb": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
-    "Fujikura Ventus Blue 8 S Hyb": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
-    "Fujikura Ventus Blue 9 X Hyb": { maximum: "42 1/2\"", minimum: "33 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 7 R": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
+    "Fujikura Ventus Blue Hybrid 8 S": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
+    "Fujikura Ventus Blue Hybrid 9 X": { maximum: "42 1/2\"", minimum: "33 3/4\"" },
 
-    "Graphite Design Tour AD DI Hyb 85- S": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
-    "Graphite Design Tour AD DI Hyb 85- X": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
-    "Graphite Design Tour AD IZ Hyb 6- R2": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
-    "Graphite Design Tour AD IZ Hyb 7- R": { maximum: "42 1/2\"", minimum: "35\"" },
+    "Graphite Design Tour AD DI Hybrid 85- S": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+    "Graphite Design Tour AD DI Hybrid 85- X": { maximum: "42 1/2\"", minimum: "33 1/4\"" },
+
+    "Graphite Design Tour AD IZ Hybrid 6- R2": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
+    "Graphite Design Tour AD IZ Hybrid 7- R": { maximum: "42 1/2\"", minimum: "35\"" },
 
     "KBS Max Graphite 45 L- Parallel": { maximum: "41 1/2\"", minimum: "37\"" },
     "KBS Max Graphite 55 A- Parallel": { maximum: "41 1/2\"", minimum: "37\"" },
     "KBS Max Graphite 65 R- Parallel": { maximum: "41 1/2\"", minimum: "37\"" },
 
-    "KBS-TGIGraphite-70-R-Iron": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
-    "KBS-TGIGraphite-80-S-Iron": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+    "KBS TGIGraphite 70 R Iron - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
+    "KBS TGIGraphite 80 S Iron - Parallel": { maximum: "41 1/2\"", minimum: "32 1/4\"" },
 
-    "KBS-Tour-85H-S-Hyb": { maximum: "42 1/2\"", minimum: "32\"" },
-    "KBS-Tour-95H-X-Hyb": { maximum: "42 1/2\"", minimum: "35\"" },
+    "KBS Tour Hybrid 85H S": { maximum: "42 1/2\"", minimum: "32\"" },
+    "KBS Tour Hybrid 95H X": { maximum: "42 1/2\"", minimum: "35\"" },
 
     "MCA Tensei AV X-Link Hybrid Blue 75 R": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
     "MCA Tensei AV X-Link Hybrid Blue 75 S": { maximum: "42 1/2\"", minimum: "34 1/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 S": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
     "MCA Tensei AV X-Link Hybrid White 85 X": { maximum: "42 1/2\"", minimum: "34 3/4\"" },
 
-    "Mitsubishi MMT 50 L- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
-    "Mitsubishi MMT 60 A- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
-    "Mitsubishi MMT 70 R- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
-    "Mitsubishi MMT 80 S- Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 50 L Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 60 A Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 70 R Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
+    "Mitsubishi MMT 80 S Iron - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
 
     "Project X Cypher 2.0 40i 4.0 - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
     "Project X Cypher 2.0 50i 5.0 - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
@@ -430,22 +474,28 @@ const HYBRID_LENGTHS = {
     "Project X Denali Frost Blue Hybrid 70 6.0": { maximum: "42 1/2\"", minimum: "30\"" },
     "Project X Denali Frost Blue Hybrid 80 6.5": { maximum: "42 1/2\"", minimum: "32\"" },
 
-    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "42 1/2\"", minimum: "34 1/2\"" },
     "Project X Denali Silver 50i 4.0 - Parallel": { maximum: "41 1/2\"", minimum: "31 1/2\"" },
     "Project X Denali Silver 60i 5.0 - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
     "Project X Denali Silver 70i 5.5 - Parallel": { maximum: "42 1/2\"", minimum: "35 1/2\"" },
     "Project X Denali Silver 80i 6.0 - Parallel": { maximum: "42 1/2\"", minimum: "34 1/2\"" },
+    "Project X Denali Silver 105i 6.0 - Parallel": { maximum: "42 1/2\"", minimum: "34 1/2\"" },
 
-    "UST Recoil 55 Dart F1- L": { maximum: "41 1/2\"", minimum: "32\"" },
-    "UST Recoil 65 Dart F2- A": { maximum: "41 1/2\"", minimum: "32\"" },
-    "UST Recoil 75 Dart F3- R": { maximum: "41 1/2\"", minimum: "32\"" },
-    "UST Recoil 75 Dart F4- S": { maximum: "41 1/2\"", minimum: "32\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.0": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+    "Project X HZRDUS GEN5 Black Hybrid 90 6.5": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+
+    "Project X TITAN Black Hybrid 80 6.0": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+    "Project X TITAN Black Hybrid 90 6.5": { maximum: "41 3/4\"", minimum: "29 3/4\"" },
+
+    "UST Recoil 55 Dart F1- L Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
+    "UST Recoil 65 Dart F2- A Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
+    "UST Recoil 75 Dart F3- R Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
+    "UST Recoil 75 Dart F4- S Iron - Parallel": { maximum: "41 1/2\"", minimum: "32\"" },
   },
 };
 
 export default function HybridLength() {
   // --- Estado del formulario ---
-  const [selectedShaft, setSelectedShaft] = useState("Accra iSeries 50i");
+  const [selectedShaft, setSelectedShaft] = useState("Accra iSeries 50i Iron - Parallel");
 
 
   // Todos los hierros utilizan la misma estructura de HYBRID_LENGTHS.
