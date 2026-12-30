@@ -1739,6 +1739,8 @@ const BRIIDaggerPlusshaftMaxList = {
     "Super Stroke Pistol 2.0": '40"',
     "Super Stroke Pistol 3.0": '40"',
     "Super Stroke Plus 2.0 XL": '40"',
+    "PXG Sink Fit Skinny": '40"',
+    "Winn Excell 15\"": '40"',
   },
 };
 
@@ -1806,6 +1808,8 @@ const BRIIDaggerPlusshaftMinList = {
     "Super Stroke Pistol 2.0": '29"',
     "Super Stroke Pistol 3.0": '29"',
     "Super Stroke Plus 2.0 XL": '31 1/2"',
+    "PXG Sink Fit Skinny": '26 1/2"',
+    "Winn Excell 15\"": '29"',
   },
 };
 
